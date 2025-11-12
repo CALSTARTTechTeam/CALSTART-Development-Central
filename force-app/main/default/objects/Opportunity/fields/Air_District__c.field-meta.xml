@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Air_District__c</fullName>
+    <inlineHelpText>If the Purchaser is a Public School District, in which air district is the school district headquarters / main office located?  See map at https://www.arb.ca.gov/capcoa/dismap.htm</inlineHelpText>
+    <label>Air District</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Antelope Valley AQMD</fullName>
+                <default>false</default>
+                <label>Antelope Valley AQMD</label>
+            </value>
+            <value>
+                <fullName>Bay Area AQMD</fullName>
+                <default>false</default>
+                <label>Bay Area AQMD</label>
+            </value>
+            <value>
+                <fullName>Eastern Kern APCD</fullName>
+                <default>false</default>
+                <label>Eastern Kern APCD</label>
+            </value>
+            <value>
+                <fullName>Feather River AQMD</fullName>
+                <default>false</default>
+                <label>Feather River AQMD</label>
+            </value>
+            <value>
+                <fullName>Glenn County APCD</fullName>
+                <default>false</default>
+                <label>Glenn County APCD</label>
+            </value>
+            <value>
+                <fullName>Great Basin Unified APCD</fullName>
+                <default>false</default>
+                <label>Great Basin Unified APCD</label>
+            </value>
+            <value>
+                <fullName>Imperial County APCD</fullName>
+                <default>false</default>
+                <label>Imperial County APCD</label>
+            </value>
+            <value>
+                <fullName>Lake County AQMD</fullName>
+                <default>false</default>
+                <label>Lake County AQMD</label>
+            </value>
+            <value>
+                <fullName>Lassen County APCD</fullName>
+                <default>false</default>
+                <label>Lassen County APCD</label>
+            </value>
+            <value>
+                <fullName>Mariposa County APCD</fullName>
+                <default>false</default>
+                <label>Mariposa County APCD</label>
+            </value>
+            <value>
+                <fullName>Mendocino County AQMD</fullName>
+                <default>false</default>
+                <label>Mendocino County AQMD</label>
+            </value>
+            <value>
+                <fullName>Modoc County APCD</fullName>
+                <default>false</default>
+                <label>Modoc County APCD</label>
+            </value>
+            <value>
+                <fullName>Mojave Desert AQMD</fullName>
+                <default>false</default>
+                <label>Mojave Desert AQMD</label>
+            </value>
+            <value>
+                <fullName>Monterey Bay Unified APCD</fullName>
+                <default>false</default>
+                <label>Monterey Bay Unified APCD</label>
+            </value>
+            <value>
+                <fullName>North Coast Unified AQMD</fullName>
+                <default>false</default>
+                <label>North Coast Unified AQMD</label>
+            </value>
+            <value>
+                <fullName>Northern Sierra Unified AQMD</fullName>
+                <default>false</default>
+                <label>Northern Sierra Unified AQMD</label>
+            </value>
+            <value>
+                <fullName>Northern Sonoma APCD</fullName>
+                <default>false</default>
+                <label>Northern Sonoma APCD</label>
+            </value>
+            <value>
+                <fullName>Placer County APCD</fullName>
+                <default>false</default>
+                <label>Placer County APCD</label>
+            </value>
+            <value>
+                <fullName>Sacramento Metro AQMD</fullName>
+                <default>false</default>
+                <label>Sacramento Metro AQMD</label>
+            </value>
+            <value>
+                <fullName>San Diego County APCD</fullName>
+                <default>false</default>
+                <label>San Diego County APCD</label>
+            </value>
+            <value>
+                <fullName>San Joaquin Unified APCD</fullName>
+                <default>false</default>
+                <label>San Joaquin Unified APCD</label>
+            </value>
+            <value>
+                <fullName>San Joaquin Unified AQMD</fullName>
+                <default>false</default>
+                <label>San Joaquin Unified AQMD</label>
+            </value>
+            <value>
+                <fullName>San Luis Obispo County APCD</fullName>
+                <default>false</default>
+                <label>San Luis Obispo County APCD</label>
+            </value>
+            <value>
+                <fullName>Santa Barbara County APCD</fullName>
+                <default>false</default>
+                <label>Santa Barbara County APCD</label>
+            </value>
+            <value>
+                <fullName>Shasta County AQMD</fullName>
+                <default>false</default>
+                <label>Shasta County AQMD</label>
+            </value>
+            <value>
+                <fullName>Siskiyou County APCD</fullName>
+                <default>false</default>
+                <label>Siskiyou County APCD</label>
+            </value>
+            <value>
+                <fullName>South Coast AQMD</fullName>
+                <default>false</default>
+                <label>South Coast AQMD</label>
+            </value>
+            <value>
+                <fullName>Tehama County APCD</fullName>
+                <default>false</default>
+                <label>Tehama County APCD</label>
+            </value>
+            <value>
+                <fullName>Tuolumne County APCD</fullName>
+                <default>false</default>
+                <label>Tuolumne County APCD</label>
+            </value>
+            <value>
+                <fullName>Trinity Public Utilities District (PUD)</fullName>
+                <default>false</default>
+                <label>Trinity Public Utilities District (PUD)</label>
+            </value>
+            <value>
+                <fullName>Ventura County APCD</fullName>
+                <default>false</default>
+                <label>Ventura County APCD</label>
+            </value>
+            <value>
+                <fullName>Yolo-Solano AQMD</fullName>
+                <default>false</default>
+                <label>Yolo-Solano AQMD</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Number_of_Power_Management__c</fullName>
+    <label>Number of Power Management</label>
+    <summarizedField>OpportunityLineItem.Quantity_Requested__c</summarizedField>
+    <summaryFilterItems>
+        <field>OpportunityLineItem.Equipment_Type_Code__c</field>
+        <operation>equals</operation>
+        <value>Power Management Equipment</value>
+    </summaryFilterItems>
+    <summaryForeignKey>OpportunityLineItem.OpportunityId</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

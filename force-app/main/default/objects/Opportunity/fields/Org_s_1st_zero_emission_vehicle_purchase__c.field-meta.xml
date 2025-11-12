@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Org_s_1st_zero_emission_vehicle_purchase__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Per #18a: Does this voucher request or batch represent your organization’s first zero-emission vehicle purchase?</description>
+    <inlineHelpText>Check yes if Per #18a: this voucher request or batch represent your organization’s first zero-emission vehicle purchase</inlineHelpText>
+    <label>Org&apos;s 1st zero-emission vehicle purchase</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

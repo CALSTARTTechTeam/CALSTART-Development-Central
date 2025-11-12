@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Verify_Fuel_Cell_Vehicle__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Tetra Tech verification of Fuel Cell Vehicle.</inlineHelpText>
+    <label>Verify Fuel Cell Vehicle</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Verify_Private_Fleet_via_Sec_of_State__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>TetraTech Verification of Secretary of State Private Fleet list</inlineHelpText>
+    <label>Verify Private Fleet via Sec. of State</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Vehicle_Completed__c</fullName>
+    <description>If the WSDOT Dealer has added the Vehicle to the WSDOT VR.</description>
+    <formula>AND(
+RecordType.DeveloperName = &quot;WDOT_Process&quot;,
+!ISBLANK(Vehicle__c),
+!ISBLANK(Full_Voucher_Request_Amount__c)
+  
+)</formula>
+    <label>Vehicle Completed</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

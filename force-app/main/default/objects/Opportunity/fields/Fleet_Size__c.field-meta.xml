@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fleet_Size__c</fullName>
+    <description>Enter the number of the of vehicles currently in purchaser&apos;s fleet.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Enter the number of vehicle in the fleet.</inlineHelpText>
+    <label>Fleet Size</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

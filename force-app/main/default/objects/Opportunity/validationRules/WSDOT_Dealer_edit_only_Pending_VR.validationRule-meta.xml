@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WSDOT_Dealer_edit_only_Pending_VR</fullName>
+    <active>true</active>
+    <description>Dealers can edit only VR = Pending Submittal</description>
+    <errorConditionFormula>AND (
+NOT(ISNEW()), $Profile.Name = &quot;WSDOT Dealer&quot;, RecordType.DeveloperName = &quot;WDOT_Process&quot;, 
+ISCHANGED(StageName),NOT(
+ISPICKVAL(PRIORVALUE(StageName),&apos;Pending Submittal&apos;)), ISPICKVAL(StageName,&apos;Submitted&apos;)
+
+
+)
+
+
+
+
+
+
+/* NOT(ISNEW()) &amp;&amp; $Profile.Name = &quot;WSDOT Dealer&quot;, (!ISPICKVAL(StageName,&apos;Pending Submittal&apos;)),
+&amp;&amp; ISCHANGED(StageName) &amp;&amp; (!ISPICKVAL(PRIORVALUE(StageName),&apos;Pending Submittal&apos;) || (ISPICKVAL(PRIORVALUE(StageName),&apos;Pending Submittal&apos;) &amp;&amp; !ISPICKVAL(StageName,&apos;Submitted&apos;)))*/</errorConditionFormula>
+    <errorMessage>You cannot change the Voucher Request once it&apos;s &quot;Submitted&quot;</errorMessage>
+</ValidationRule>

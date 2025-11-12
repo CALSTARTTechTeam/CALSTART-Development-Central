@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ACH_Payment_Enrolled__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Used when dealership is ACH enrolled</description>
+    <label>ACH Payment Enrolled</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

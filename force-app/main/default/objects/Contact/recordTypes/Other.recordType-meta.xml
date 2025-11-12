@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Other</fullName>
+    <active>true</active>
+    <compactLayoutAssignment>Contact_Layout</compactLayoutAssignment>
+    <description>Other contacts are any contact who is not a Dealer, including WDOT Purchaser</description>
+    <label>Other</label>
+    <picklistValues>
+        <picklist>Contact_Authorized_to_Sign__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Equipment_Vehicle_Type__c</picklist>
+        <values>
+            <fullName>Off-Road Equipment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>On-Road Vehicle</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>LeadSource</picklist>
+        <values>
+            <fullName>Advertisement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Employee Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Google AdWords</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Partner</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Purchased List</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trade Show</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Webinar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Website</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Manufacturer__c</picklist>
+        <values>
+            <fullName>AEM %28Advanced Energy Machines LLC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Artemis Technologies North America LLC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Atlas Copco Power Technique North America</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Autocar Trucks</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BYD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BYD Coach and Bus LLC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BYD Motors%2C Inc%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Battle Motors</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bobcat Company</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bollinger Motors</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CARER Electric Forklift Solutions</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CNH Industrial America LLC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Caterpillar Inc%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Complete Coach Works</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DANNAR%2C Inc%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dynapac North America%2C LLC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EODev</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Endera</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eneridge inc%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>First Green Industries</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Flory Industries</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ford Motor Company</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Freightliner Custom Chassis Corporation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Freightliner Inc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GILLIG LLC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General Motors</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>GreenPower Motor Company</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Harbinger Motors Inc%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hexagon Purus Systems USA LLC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hyundai Motor Company</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IC Bus%2C LLC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ITW GSE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>International Motors%2C LLC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Isuzu Motors Limited</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>JCB Incorporated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>KARSAN%2FDamera</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kalmar Ottawa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kalmar USA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kenworth</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Konecranes Inc%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Liebherr-Werk Nenzing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mack Trucks</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maxwell Vehicles Inc%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Micro Bird</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Monarch Tractor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Motiv Power Systems%2C Inc%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mullen Automotive</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NOMAD Transportable Power Systems Inc%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Navistar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Optimal-Electric Vehicle</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Orange EV</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oshkosh AeroTech</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Oshkosh Corporation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Peterbilt</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Portable Electric LTD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RCL Components Inc%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rivian Automotive%2C LLC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rizon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Saga Robotics%2C Inc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Silverback Marine</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Southern Beams Builds</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Taylor Machine Works</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Terberg Benschop B%2EV%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Terminalift%2C LLC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tesla%2C Inc%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Thomas Built</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Triathlon Battery Solutions Inc%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VITA Power</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Viridi Parente Inc%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vision Marine Technologies Inc%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Voltari Electric Inc%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Volvo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Volvo Construction Equipment Services</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Westhill Innovation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wiggins Lift Company Inc%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Workhorse Group</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Xos Fleet</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Xos Fleet%2C Inc%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zephir-Trackmobile</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Name</picklist>
+        <values>
+            <fullName>Dr%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mr%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mrs%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ms%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prof%2E</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

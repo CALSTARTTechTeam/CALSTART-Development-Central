@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Utility__c</fullName>
+    <label>Utility</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Bear Valley Electric Service (BVES)</fullName>
+                <default>false</default>
+                <label>Bear Valley Electric Service (BVES)</label>
+            </value>
+            <value>
+                <fullName>Liberty Utilities (a.k.a. CalPeco for California Pacific Electric Co.)</fullName>
+                <default>false</default>
+                <label>Liberty Utilities (a.k.a. CalPeco for California Pacific Electric Co.)</label>
+            </value>
+            <value>
+                <fullName>Pacific Gas and Electric Company (PG&amp;E)</fullName>
+                <default>false</default>
+                <label>Pacific Gas and Electric Company (PG&amp;E)</label>
+            </value>
+            <value>
+                <fullName>PacifiCorp</fullName>
+                <default>false</default>
+                <label>PacifiCorp</label>
+            </value>
+            <value>
+                <fullName>San Diego Gas &amp; Electric (SDG&amp;E)</fullName>
+                <default>false</default>
+                <label>San Diego Gas &amp; Electric (SDG&amp;E)</label>
+            </value>
+            <value>
+                <fullName>Southern California Edison (SCE)</fullName>
+                <default>false</default>
+                <label>Southern California Edison (SCE)</label>
+            </value>
+            <value>
+                <fullName>Publicly Owned LSEs Including Publicly Owned Utilities (POUs)</fullName>
+                <default>false</default>
+                <label>Publicly Owned LSEs Including Publicly Owned Utilities (POUs)</label>
+            </value>
+            <value>
+                <fullName>Alameda Municipal Power</fullName>
+                <default>false</default>
+                <label>Alameda Municipal Power</label>
+            </value>
+            <value>
+                <fullName>Anaheim, City of</fullName>
+                <default>false</default>
+                <label>Anaheim, City of</label>
+            </value>
+            <value>
+                <fullName>Public Utilities Department</fullName>
+                <default>false</default>
+                <label>Public Utilities Department</label>
+            </value>
+            <value>
+                <fullName>Azusa Light and Water</fullName>
+                <default>false</default>
+                <label>Azusa Light and Water</label>
+            </value>
+            <value>
+                <fullName>Banning, City of</fullName>
+                <default>false</default>
+                <label>Banning, City of</label>
+            </value>
+            <value>
+                <fullName>Electric Department</fullName>
+                <default>false</default>
+                <label>Electric Department</label>
+            </value>
+            <value>
+                <fullName>Biggs Municipal Utilities</fullName>
+                <default>false</default>
+                <label>Biggs Municipal Utilities</label>
+            </value>
+            <value>
+                <fullName>Burbank Water and Power</fullName>
+                <default>false</default>
+                <label>Burbank Water and Power</label>
+            </value>
+            <value>
+                <fullName>CCSF (also called the Power Enterprise of the</fullName>
+                <default>false</default>
+                <label>CCSF (also called the Power Enterprise of the</label>
+            </value>
+            <value>
+                <fullName>San Francisco Public Utilities Commission)</fullName>
+                <default>false</default>
+                <label>San Francisco Public Utilities Commission)</label>
+            </value>
+            <value>
+                <fullName>Cerritos, City of</fullName>
+                <default>false</default>
+                <label>Cerritos, City of</label>
+            </value>
+            <value>
+                <fullName>Cerritos Electric Utility</fullName>
+                <default>false</default>
+                <label>Cerritos Electric Utility</label>
+            </value>
+            <value>
+                <fullName>City of Industry</fullName>
+                <default>false</default>
+                <label>City of Industry</label>
+            </value>
+            <value>
+                <fullName>Administrative Offices</fullName>
+                <default>false</default>
+                <label>Administrative Offices</label>
+            </value>
+            <value>
+                <fullName>Colton Public Utilities</fullName>
+                <default>false</default>
+                <label>Colton Public Utilities</label>
+            </value>
+            <value>
+                <fullName>Corona, City of</fullName>
+                <default>false</default>
+                <label>Corona, City of</label>
+            </value>
+            <value>
+                <fullName>Department of Water and Power</fullName>
+                <default>false</default>
+                <label>Department of Water and Power</label>
+            </value>
+            <value>
+                <fullName>Eastside Power Authority</fullName>
+                <default>false</default>
+                <label>Eastside Power Authority</label>
+            </value>
+            <value>
+                <fullName>Glendale Water and Power</fullName>
+                <default>false</default>
+                <label>Glendale Water and Power</label>
+            </value>
+            <value>
+                <fullName>Gridley Electric Utility</fullName>
+                <default>false</default>
+                <label>Gridley Electric Utility</label>
+            </value>
+            <value>
+                <fullName>Healdsburg, City of, Electric Department</fullName>
+                <default>false</default>
+                <label>Healdsburg, City of, Electric Department</label>
+            </value>
+            <value>
+                <fullName>Imperial Irrigation District (IID)</fullName>
+                <default>false</default>
+                <label>Imperial Irrigation District (IID)</label>
+            </value>
+            <value>
+                <fullName>Kirkwood Meadows Public Utility District</fullName>
+                <default>false</default>
+                <label>Kirkwood Meadows Public Utility District</label>
+            </value>
+            <value>
+                <fullName>Lassen Municipal Utility District</fullName>
+                <default>false</default>
+                <label>Lassen Municipal Utility District</label>
+            </value>
+            <value>
+                <fullName>Lathrop Irrigation District</fullName>
+                <default>false</default>
+                <label>Lathrop Irrigation District</label>
+            </value>
+            <value>
+                <fullName>Lodi Electric Utility</fullName>
+                <default>false</default>
+                <label>Lodi Electric Utility</label>
+            </value>
+            <value>
+                <fullName>Lompoc, City of, Electric Division</fullName>
+                <default>false</default>
+                <label>Lompoc, City of, Electric Division</label>
+            </value>
+            <value>
+                <fullName>Los Angeles Department of Water &amp; Power (LADWP)</fullName>
+                <default>false</default>
+                <label>Los Angeles Department of Water &amp; Power (LADWP)</label>
+            </value>
+            <value>
+                <fullName>Merced Irrigation District (MeID)</fullName>
+                <default>false</default>
+                <label>Merced Irrigation District (MeID)</label>
+            </value>
+            <value>
+                <fullName>Metropolitan Water District of So. Cal. (MWD)</fullName>
+                <default>false</default>
+                <label>Metropolitan Water District of So. Cal. (MWD)</label>
+            </value>
+            <value>
+                <fullName>Modesto Irrigation District (MID)</fullName>
+                <default>false</default>
+                <label>Modesto Irrigation District (MID)</label>
+            </value>
+            <value>
+                <fullName>Moreno Valley Utility (MVU)</fullName>
+                <default>false</default>
+                <label>Moreno Valley Utility (MVU)</label>
+            </value>
+            <value>
+                <fullName>Needles, City of (Public Utility Authority)</fullName>
+                <default>false</default>
+                <label>Needles, City of (Public Utility Authority)</label>
+            </value>
+            <value>
+                <fullName>Palo Alto, City of, Utilities Department</fullName>
+                <default>false</default>
+                <label>Palo Alto, City of, Utilities Department</label>
+            </value>
+            <value>
+                <fullName>Pasadena Water and Power</fullName>
+                <default>false</default>
+                <label>Pasadena Water and Power</label>
+            </value>
+            <value>
+                <fullName>Pittsburg, City of</fullName>
+                <default>false</default>
+                <label>Pittsburg, City of</label>
+            </value>
+            <value>
+                <fullName>Port of Oakland</fullName>
+                <default>false</default>
+                <label>Port of Oakland</label>
+            </value>
+            <value>
+                <fullName>Port of Stockton</fullName>
+                <default>false</default>
+                <label>Port of Stockton</label>
+            </value>
+            <value>
+                <fullName>Power and Water Resources Pooling Authority (PWRPA)</fullName>
+                <default>false</default>
+                <label>Power and Water Resources Pooling Authority (PWRPA)</label>
+            </value>
+            <value>
+                <fullName>Rancho Cucamonga Municipal Utility</fullName>
+                <default>false</default>
+                <label>Rancho Cucamonga Municipal Utility</label>
+            </value>
+            <value>
+                <fullName>Redding Electric Utility</fullName>
+                <default>false</default>
+                <label>Redding Electric Utility</label>
+            </value>
+            <value>
+                <fullName>Riverside, City of</fullName>
+                <default>false</default>
+                <label>Riverside, City of</label>
+            </value>
+            <value>
+                <fullName>Roseville Electric</fullName>
+                <default>false</default>
+                <label>Roseville Electric</label>
+            </value>
+            <value>
+                <fullName>Sacramento Municipal Utility District (SMUD)</fullName>
+                <default>false</default>
+                <label>Sacramento Municipal Utility District (SMUD)</label>
+            </value>
+            <value>
+                <fullName>Shasta Lake, City of</fullName>
+                <default>false</default>
+                <label>Shasta Lake, City of</label>
+            </value>
+            <value>
+                <fullName>Shelter Cove Resort Improvement District</fullName>
+                <default>false</default>
+                <label>Shelter Cove Resort Improvement District</label>
+            </value>
+            <value>
+                <fullName>Silicon Valley Power (SVP)</fullName>
+                <default>false</default>
+                <label>Silicon Valley Power (SVP)</label>
+            </value>
+            <value>
+                <fullName>Turlock Irrigation District (TID)</fullName>
+                <default>false</default>
+                <label>Turlock Irrigation District (TID)</label>
+            </value>
+            <value>
+                <fullName>Ukiah, City of</fullName>
+                <default>false</default>
+                <label>Ukiah, City of</label>
+            </value>
+            <value>
+                <fullName>Vernon, City of</fullName>
+                <default>false</default>
+                <label>Vernon, City of</label>
+            </value>
+            <value>
+                <fullName>Victorville Municipal Utilities Services</fullName>
+                <default>false</default>
+                <label>Victorville Municipal Utilities Services</label>
+            </value>
+            <value>
+                <fullName>Rural Electric Cooperatives</fullName>
+                <default>false</default>
+                <label>Rural Electric Cooperatives</label>
+            </value>
+            <value>
+                <fullName>Anza Electric Cooperative, Inc.</fullName>
+                <default>false</default>
+                <label>Anza Electric Cooperative, Inc.</label>
+            </value>
+            <value>
+                <fullName>Plumas-Sierra Rural Electric Cooperative</fullName>
+                <default>false</default>
+                <label>Plumas-Sierra Rural Electric Cooperative</label>
+            </value>
+            <value>
+                <fullName>Surprise Valley Electrification Corporation</fullName>
+                <default>false</default>
+                <label>Surprise Valley Electrification Corporation</label>
+            </value>
+            <value>
+                <fullName>Valley Electric Association, Inc.</fullName>
+                <default>false</default>
+                <label>Valley Electric Association, Inc.</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

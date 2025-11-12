@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SORE_Restrict_Battery_Creation</fullName>
+    <active>true</active>
+    <errorConditionFormula>RecordType.DeveloperName = &apos;SORE_Voucher_Process&apos; &amp;&amp;
+(((Eligible_Cartridge_Amount__c &lt; 0 &amp;&amp; PRIORVALUE(Eligible_Cartridge_Amount__c) &lt;= 0 &amp;&amp; ISCHANGED(Number_of_Cartridge__c)) ||
+(Eligible_Cartridge_Amount__c &lt; 0 &amp;&amp; abs(Eligible_Cartridge_Amount__c) &gt; Cartridge_Price__c &amp;&amp; ISCHANGED(Number_of_Cartridge__c))) ||
+((Eligible_Backpack_Amount__c &lt; 0 &amp;&amp; PRIORVALUE(Eligible_Backpack_Amount__c) &lt;= 0 &amp;&amp; ISCHANGED(Number_of_Backpack__c)) ||
+(Eligible_Backpack_Amount__c &lt; 0 &amp;&amp; abs(Eligible_Backpack_Amount__c) &gt; Backpack_Price__c &amp;&amp; ISCHANGED(Number_of_Backpack__c))))</errorConditionFormula>
+    <errorMessage>You are not eligible to add more Batteries. Either reduce the quantity of Batteries or add more equipments.</errorMessage>
+</ValidationRule>

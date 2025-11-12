@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Dealership_Physical_Address__c</fullName>
+    <description>From WAZIP Dealer Registration Form,
+ will map to standard billing/physical address</description>
+    <label>Dealership Physical Address</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Address</type>
+</CustomField>

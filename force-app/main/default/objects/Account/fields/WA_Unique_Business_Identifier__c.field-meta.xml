@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WA_Unique_Business_Identifier__c</fullName>
+    <description>WSDOT Dealer should provide WA Unique Business Identifier (UBI) #</description>
+    <externalId>false</externalId>
+    <inlineHelpText>UBI # should be 9 digit number.</inlineHelpText>
+    <label>Unique Business Identifier UBI</label>
+    <length>9</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Newsletter__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>this field is used by pardot for newsletter list</description>
+    <label>Newsletter</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

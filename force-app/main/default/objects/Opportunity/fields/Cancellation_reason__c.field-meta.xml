@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cancellation_reason__c</fullName>
+    <label>Cancellation reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Duplicate request</fullName>
+                <default>false</default>
+                <label>Duplicate request</label>
+            </value>
+            <value>
+                <fullName>Exceeds Purchaser Equipment Limit: PME</fullName>
+                <default>false</default>
+                <label>Exceeds Purchaser Equipment Limit: PME</label>
+            </value>
+            <value>
+                <fullName>Failure to Sign Redemption Form</fullName>
+                <default>false</default>
+                <label>Failure to Sign Redemption Form</label>
+            </value>
+            <value>
+                <fullName>Failure to sign Terms &amp; Conditions</fullName>
+                <default>false</default>
+                <label>Failure to sign Terms &amp; Conditions</label>
+            </value>
+            <value>
+                <fullName>Funding/Financial issues</fullName>
+                <default>false</default>
+                <label>Funding/Financial issues</label>
+            </value>
+            <value>
+                <fullName>Ineligible Purchaser</fullName>
+                <default>false</default>
+                <label>Ineligible Purchaser</label>
+            </value>
+            <value>
+                <fullName>Invalid Document Provided</fullName>
+                <default>false</default>
+                <label>Invalid Document Provided</label>
+            </value>
+            <value>
+                <fullName>Past expiration date</fullName>
+                <default>false</default>
+                <label>Past expiration date</label>
+            </value>
+            <value>
+                <fullName>Purchaser Funding Cap</fullName>
+                <default>false</default>
+                <label>Purchaser Funding Cap</label>
+            </value>
+            <value>
+                <fullName>Purchaser requested cancellation</fullName>
+                <default>false</default>
+                <label>Purchaser requested cancellation</label>
+            </value>
+            <value>
+                <fullName>Submitted before application window opened</fullName>
+                <default>false</default>
+                <label>Submitted before application window opened</label>
+            </value>
+            <value>
+                <fullName>Unable to Verify Eligibility</fullName>
+                <default>false</default>
+                <label>Unable to Verify Eligibility</label>
+            </value>
+            <value>
+                <fullName>Unresponsive to follow up</fullName>
+                <default>false</default>
+                <label>Unresponsive to follow up</label>
+            </value>
+            <value>
+                <fullName>Waitlisted - Not Selected for Funding</fullName>
+                <default>false</default>
+                <label>Waitlisted - Not Selected for Funding</label>
+            </value>
+            <value>
+                <fullName>Purchaser Requested Cancellation - Equipment Add-On Unavailable</fullName>
+                <default>false</default>
+                <label>Purchaser Requested Cancellation - Equipment Add-On Unavailable</label>
+            </value>
+            <value>
+                <fullName>Purchaser Rolling Cap Exceeded</fullName>
+                <default>false</default>
+                <label>Purchaser Rolling Cap Exceeded</label>
+            </value>
+            <value>
+                <fullName>Purchaser Cycle Cap Exceeded</fullName>
+                <default>false</default>
+                <label>Purchaser Cycle Cap Exceeded</label>
+            </value>
+            <value>
+                <fullName>Related Voucher(s) cancelled</fullName>
+                <default>false</default>
+                <label>Related Voucher(s) cancelled</label>
+            </value>
+            <value>
+                <fullName>Fleet cap</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Fleet cap</label>
+            </value>
+            <value>
+                <fullName>OEM cap</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>OEM cap</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>Voided (HVIP funding never secured)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Voided (HVIP funding never secured)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VRF_Expiration_Date__c</fullName>
+    <formula>IF( 
+  RecordType.DeveloperName = &quot;WDOT_Process&quot;,
+  Voucher_Created_Date__c + 365,
+
+  IF(
+    ISBLANK(Signed_Forms_Received_Date__c),
+    NULL,
+
+    IF(
+      Voucher_Request_submitted_date__c &gt; DATE(2024, 11, 24),
+      Signed_Forms_Received_Date__c + 60,
+      Signed_Forms_Received_Date__c + 365  
+    )
+  )
+)</formula>
+    <inlineHelpText>Voucher Created Date + 365</inlineHelpText>
+    <label>Expiration Date</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

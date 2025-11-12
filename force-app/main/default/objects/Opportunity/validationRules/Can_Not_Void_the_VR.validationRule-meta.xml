@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Can_Not_Void_the_VR</fullName>
+    <active>true</active>
+    <errorConditionFormula>And( ISCHANGED( StageName ),  ISPICKVAL(StageName, &apos;Cancel/Void&apos;), SORE_Actual_Voucher_Request_Amount__c &lt;&gt; 0, Actual_Quantity_Requested__c &lt;&gt; 0
+)</errorConditionFormula>
+    <errorMessage>Please Cancel existing Redemption Requests. You can&apos;t Void the Voucher Request where &quot;SORE Actual Voucher Request Amount&quot; is not &quot;$0,00&quot;. Still have Open Redemption Requests</errorMessage>
+</ValidationRule>

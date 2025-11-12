@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Extended_Expiration_Date__c</fullName>
+    <description>In case of extend opportunity to submit the Redemption request for Applicant</description>
+    <inlineHelpText>If the Voucher Requesdt has expired, but the applicant still needs to submit the redemption request.</inlineHelpText>
+    <label>Extended Expiration Date</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>DBA__c</fullName>
+    <description>Dealership Name (DBA</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Dealership Name (DBA</inlineHelpText>
+    <label>DBA</label>
+    <length>150</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

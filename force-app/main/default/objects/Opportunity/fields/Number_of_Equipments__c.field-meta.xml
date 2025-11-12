@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Number_of_Equipments__c</fullName>
+    <inlineHelpText>No Batteries, No Charger, No Power Management Equipment, No Redemption Assist Tool</inlineHelpText>
+    <label>Number of Equipments</label>
+    <summarizedField>OpportunityLineItem.Quantity_Requested__c</summarizedField>
+    <summaryFilterItems>
+        <field>OpportunityLineItem.Equipment_Type_Code__c</field>
+        <operation>notEqual</operation>
+        <value>Batteries &gt;700Wh</value>
+    </summaryFilterItems>
+    <summaryFilterItems>
+        <field>OpportunityLineItem.Equipment_Type_Code__c</field>
+        <operation>notEqual</operation>
+        <value>Batteries &lt;700Wh</value>
+    </summaryFilterItems>
+    <summaryFilterItems>
+        <field>OpportunityLineItem.Equipment_Type_Code__c</field>
+        <operation>notEqual</operation>
+        <value>Charger</value>
+    </summaryFilterItems>
+    <summaryFilterItems>
+        <field>OpportunityLineItem.Equipment_Type_Code__c</field>
+        <operation>notEqual</operation>
+        <value>Power Management Equipment</value>
+    </summaryFilterItems>
+    <summaryFilterItems>
+        <field>OpportunityLineItem.Equipment_Type_Code__c</field>
+        <operation>notEqual</operation>
+        <value>Redemption Assist Tool</value>
+    </summaryFilterItems>
+    <summaryForeignKey>OpportunityLineItem.OpportunityId</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WSDOT_if_Operating_less_than_1_y_in_WA</fullName>
+    <active>true</active>
+    <description>we allow to submit if Operating less than 1 y in WA?
+must be 1yr as of the date of submittal</description>
+    <errorConditionFormula>ISPICKVAL( Operating_for_at_least_1_year__c , &quot;No&quot;) &amp;&amp; RecordType.DeveloperName = &quot;WDOT_Process&quot;</errorConditionFormula>
+    <errorMessage>To submit a voucher request, your business must have been operating in WA for at least one year</errorMessage>
+</ValidationRule>

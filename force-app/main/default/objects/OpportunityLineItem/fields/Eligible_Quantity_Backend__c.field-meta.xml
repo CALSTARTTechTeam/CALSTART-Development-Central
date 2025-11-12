@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Eligible_Quantity_Backend__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF( Equipment_Type_Code__c != &apos;Batteries &gt;700Wh&apos; &amp;&amp; Equipment_Type_Code__c != &apos;Batteries &lt;700Wh&apos; &amp;&amp; Equipment_Type_Code__c != &apos;Charger&apos;,
+100, IF(Equipment_Type_Code__c = &apos;Batteries &lt;700Wh&apos;,
+Opportunity.Eligible_Cartridge_Amount__c/ListPrice ,IF(Equipment_Type_Code__c = &apos;Batteries &lt;700Wh&apos;,
+Opportunity.Eligible_Backpack_Amount__c/ListPrice,IF(Equipment_Type_Code__c = &apos;Charger&apos;,
+Opportunity.Number_of_Equipments__c - Opportunity.Number_of_Charger_code__c ,0 ) )))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Eligible Quantity_Backend</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

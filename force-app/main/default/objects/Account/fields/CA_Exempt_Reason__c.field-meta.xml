@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CA_Exempt_Reason__c</fullName>
+    <label>CA # Exempt Reason</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Transit Bus Fleet</fullName>
+                <default>false</default>
+                <label>Transit Bus Fleet</label>
+            </value>
+            <value>
+                <fullName>Public Agency</fullName>
+                <default>false</default>
+                <label>Public Agency</label>
+            </value>
+            <value>
+                <fullName>All Electric Vehicle Fleet</fullName>
+                <default>false</default>
+                <label>All Electric Vehicle Fleet</label>
+            </value>
+            <value>
+                <fullName>Fleet with vehicles fueled exclusively with gasoline or alternative fuels</fullName>
+                <default>false</default>
+                <label>Fleet with vehicles fueled exclusively with gasoline or alternative fuels</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

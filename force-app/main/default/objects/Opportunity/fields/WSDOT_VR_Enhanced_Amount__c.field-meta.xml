@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WSDOT_VR_Enhanced_Amount__c</fullName>
+    <description>Calculates WSDOT VR Enhanced Amount if any Enhanced Amount Questions = Yes</description>
+    <formula>CASE(
+  TEXT(Vehicle__r.Class__c),
+
+  &quot;Class 2b&quot;,
+    IF(
+      OR(
+        TEXT(Tribal_Community__c) = &quot;Yes&quot;,
+        TEXT(Is_Purchaser_Small_Business__c) = &quot;Yes&quot;,
+        TEXT(Business_has_non_profit_status__c) = &quot;Yes&quot;,
+        TEXT(Vehicle_performing_Drayage_operations__c) = &quot;Yes&quot;,
+        TEXT(Are_you_OMWBE_State_Certified__c) = &quot;Yes&quot;
+      ),
+      9000,
+      0
+    ),
+
+  &quot;Class 3&quot;,
+    IF(
+      OR(
+        TEXT(Tribal_Community__c) = &quot;Yes&quot;,
+        TEXT(Is_Purchaser_Small_Business__c) = &quot;Yes&quot;,
+        TEXT(Business_has_non_profit_status__c) = &quot;Yes&quot;,
+        TEXT(Vehicle_performing_Drayage_operations__c) = &quot;Yes&quot;,
+        TEXT(Are_you_OMWBE_State_Certified__c) = &quot;Yes&quot;
+      ),
+      40000,
+     0
+    ),
+
+  &quot;Class 4&quot;,
+    IF(
+      OR(
+        TEXT(Tribal_Community__c) = &quot;Yes&quot;,
+        TEXT(Is_Purchaser_Small_Business__c) = &quot;Yes&quot;,
+        TEXT(Business_has_non_profit_status__c) = &quot;Yes&quot;,
+        TEXT(Vehicle_performing_Drayage_operations__c) = &quot;Yes&quot;,
+        TEXT(Are_you_OMWBE_State_Certified__c) = &quot;Yes&quot;
+      ),
+      50000,
+     0
+    ),
+
+  &quot;Class 5&quot;,
+    IF(
+      OR(
+        TEXT(Tribal_Community__c) = &quot;Yes&quot;,
+        TEXT(Is_Purchaser_Small_Business__c) = &quot;Yes&quot;,
+        TEXT(Business_has_non_profit_status__c) = &quot;Yes&quot;,
+        TEXT(Vehicle_performing_Drayage_operations__c) = &quot;Yes&quot;,
+        TEXT(Are_you_OMWBE_State_Certified__c) = &quot;Yes&quot;
+      ),
+      90000,
+      0
+    ),
+
+  &quot;Class 6&quot;,
+    IF(
+      OR(
+        TEXT(Tribal_Community__c) = &quot;Yes&quot;,
+        TEXT(Is_Purchaser_Small_Business__c) = &quot;Yes&quot;,
+        TEXT(Business_has_non_profit_status__c) = &quot;Yes&quot;,
+        TEXT(Vehicle_performing_Drayage_operations__c) = &quot;Yes&quot;,
+        TEXT(Are_you_OMWBE_State_Certified__c) = &quot;Yes&quot;
+      ),
+      90000,
+      0
+    ),
+
+  &quot;Class 7&quot;,
+    IF(
+      OR(
+        TEXT(Tribal_Community__c) = &quot;Yes&quot;,
+        TEXT(Is_Purchaser_Small_Business__c) = &quot;Yes&quot;,
+        TEXT(Business_has_non_profit_status__c) = &quot;Yes&quot;,
+        TEXT(Vehicle_performing_Drayage_operations__c) = &quot;Yes&quot;,
+        TEXT(Are_you_OMWBE_State_Certified__c) = &quot;Yes&quot;
+      ),
+      240000,
+      0
+    ),
+
+  &quot;Class 8&quot;,
+    IF(
+      OR(
+        TEXT(Tribal_Community__c) = &quot;Yes&quot;,
+        TEXT(Is_Purchaser_Small_Business__c) = &quot;Yes&quot;,
+        TEXT(Business_has_non_profit_status__c) = &quot;Yes&quot;,
+        TEXT(Vehicle_performing_Drayage_operations__c) = &quot;Yes&quot;,
+        TEXT(Are_you_OMWBE_State_Certified__c) = &quot;Yes&quot;
+      ),
+      340000,
+      0
+    ),
+
+  &quot;Class 8 Fuel Cell&quot;,
+    IF(
+      OR(
+        TEXT(Tribal_Community__c) = &quot;Yes&quot;,
+        TEXT(Is_Purchaser_Small_Business__c) = &quot;Yes&quot;,
+        TEXT(Business_has_non_profit_status__c) = &quot;Yes&quot;,
+        TEXT(Vehicle_performing_Drayage_operations__c) = &quot;Yes&quot;,
+        TEXT(Are_you_OMWBE_State_Certified__c) = &quot;Yes&quot;
+      ),
+      420000,
+      0
+    ),
+
+  NULL
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>[DEP] WSDOT VR Enhanced Amount</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

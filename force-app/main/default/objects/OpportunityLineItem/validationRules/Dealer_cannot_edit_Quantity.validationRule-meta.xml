@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Dealer_cannot_edit_Quantity</fullName>
+    <active>true</active>
+    <description>dealers can&apos;t edit vehicles after submission</description>
+    <errorConditionFormula>Opportunity.RecordType.DeveloperName = &apos;SORE_Voucher_Process&apos; &amp;&amp; ISCHANGED( Quantity_Requested__c ) &amp;&amp; NOT(ISNEW())</errorConditionFormula>
+    <errorMessage>You are not allowed to edit quantity. Please add or delete equipment.</errorMessage>
+</ValidationRule>

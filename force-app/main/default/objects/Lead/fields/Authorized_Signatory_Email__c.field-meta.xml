@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Authorized_Signatory_Email__c</fullName>
+    <description>Please provide the email address of the authorized signatory who will be signing WAZIP documents on behalf of your dealership.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Please provide the email address of the authorized signatory who will be signing WAZIP documents on behalf of your dealership.</inlineHelpText>
+    <label>Authorized Signatory Email</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Email</type>
+    <unique>false</unique>
+</CustomField>

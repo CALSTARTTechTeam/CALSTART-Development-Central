@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Formstack_URL__c</fullName>
+    <inlineHelpText>If the purchaser does not receive the form, copy-paste the URL for the purchaser form into an email message and send to them. They are also advised to check their junk folder and contact their I.T. department</inlineHelpText>
+    <label>Formstack URL</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Url</type>
+</CustomField>

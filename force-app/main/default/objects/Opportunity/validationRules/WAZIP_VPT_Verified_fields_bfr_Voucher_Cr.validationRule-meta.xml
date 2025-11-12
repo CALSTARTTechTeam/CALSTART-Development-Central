@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WAZIP_VPT_Verified_fields_bfr_Voucher_Cr</fullName>
+    <active>false</active>
+    <description>a rule which prevents VPT team to move the record to “Voucher Created” if ALL VPT verification fields are not verified</description>
+    <errorConditionFormula>IF( RecordType.DeveloperName = &quot;WDOT_Process&quot; &amp;&amp;  ISCHANGED( StageName)&amp;&amp; ISPICKVAL(StageName, &quot;Voucher Created&quot;)&amp;&amp;  !WAZIP_VPT_Verification_Completed__c , true, false)</errorConditionFormula>
+    <errorMessage>Please complete ALL VPT Verification fields before changing the status to &apos;Voucher Created&apos;</errorMessage>
+</ValidationRule>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>How_do_you_identify__c</fullName>
+    <label>How do you identify?</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Black, African American, or African</fullName>
+                <default>false</default>
+                <label>Black, African American, or African</label>
+            </value>
+            <value>
+                <fullName>Indigenous or Native American</fullName>
+                <default>false</default>
+                <label>Indigenous or Native American</label>
+            </value>
+            <value>
+                <fullName>Latino, Latina, Latinx, or Latine</fullName>
+                <default>false</default>
+                <label>Latino, Latina, Latinx, or Latine</label>
+            </value>
+            <value>
+                <fullName>Asian or Pacific Islander</fullName>
+                <default>false</default>
+                <label>Asian or Pacific Islander</label>
+            </value>
+            <value>
+                <fullName>Middle Eastern</fullName>
+                <default>false</default>
+                <label>Middle Eastern</label>
+            </value>
+            <value>
+                <fullName>Caucasian or White</fullName>
+                <default>false</default>
+                <label>Caucasian or White</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

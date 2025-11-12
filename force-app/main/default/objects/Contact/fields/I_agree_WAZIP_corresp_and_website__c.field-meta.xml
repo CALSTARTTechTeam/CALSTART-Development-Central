@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>I_agree_WAZIP_corresp_and_website__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>I (Dealer) agree to receive correspondence from WAZIP and have my contact information added to the WAZIP website.
+From WAZIP Dealer Registration Form</description>
+    <inlineHelpText>Dealer agrees to receive correspondence from WAZIP and have my contact information added to the WAZIP website.</inlineHelpText>
+    <label>Agree to Corresp &amp; Contact Info Added</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

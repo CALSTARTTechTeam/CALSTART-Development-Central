@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Secondary_Extended_Expiration_Date__c</fullName>
+    <inlineHelpText>This field should only be used in cases where an exception has been formally approved to extend the expiration date beyond the max of 18 months</inlineHelpText>
+    <label>[DEP] Secondary Extended Expiration Date</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Date</type>
+</CustomField>

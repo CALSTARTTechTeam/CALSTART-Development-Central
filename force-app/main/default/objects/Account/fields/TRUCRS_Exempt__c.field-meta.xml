@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TRUCRS_Exempt__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Purchaser claiming exemption must submit a letter of explanation to
+voucherprocessing@tetratech.com within 30 calendar days of the date the voucher was
+requested.</inlineHelpText>
+    <label>TRUCRS Exempt</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

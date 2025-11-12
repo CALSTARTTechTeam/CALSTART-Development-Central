@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Entity_Address_Same_as_Physical__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>if the Dealership Entity Address is the same as the Dealership’s Physical Address
+From WAZIP Dealer Registration Form</description>
+    <label>Entity Address Same as Physical</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

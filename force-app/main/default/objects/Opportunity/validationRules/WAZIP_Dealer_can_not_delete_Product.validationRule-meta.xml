@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WAZIP_Dealer_can_not_delete_Product</fullName>
+    <active>true</active>
+    <errorConditionFormula>RecordType.DeveloperName = &quot;WDOT_Process&quot; &amp;&amp;  ISCHANGED( of_Types_of_Vehicles__c ) &amp;&amp;  of_Types_of_Vehicles__c =0 
+&amp;&amp; $Profile.Name = &quot;WSDOT Dealer&quot;
+/*&amp;&amp; Number_of_Line_Items__c &lt; PRIORVALUE(Number_of_Line_Items__c)*/</errorConditionFormula>
+    <errorMessage>You do not have permission to delete this product.</errorMessage>
+</ValidationRule>

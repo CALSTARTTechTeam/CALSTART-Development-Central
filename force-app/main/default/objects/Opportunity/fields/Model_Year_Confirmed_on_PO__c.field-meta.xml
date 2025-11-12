@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Model_Year_Confirmed_on_PO__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Tetra Tech checklist that verify if Model Year is confirmed on purchase order.</inlineHelpText>
+    <label>Model Year Confirmed on PO</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

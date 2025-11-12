@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Dealer_cannot_change_status</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+				ISCHANGED(StageName), 
+				NOT(ISPICKVAL( StageName , &quot;Submitted&quot;)),
+    $Profile.Name = &quot;SORE VPC Dealer&quot;
+)</errorConditionFormula>
+    <errorMessage>You cannot edit your request once it has been submitted. Please contact Tetra Tech if you need assistance.</errorMessage>
+</ValidationRule>

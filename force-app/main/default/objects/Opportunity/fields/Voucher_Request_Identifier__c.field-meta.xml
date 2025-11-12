@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Voucher_Request_Identifier__c</fullName>
+    <description>Field to determine sequential number for voucher requests. This was created in 2022 to use with new request.</description>
+    <displayFormat>REQ-{0000000}</displayFormat>
+    <externalId>false</externalId>
+    <label>Voucher Request Identifier</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>AutoNumber</type>
+</CustomField>

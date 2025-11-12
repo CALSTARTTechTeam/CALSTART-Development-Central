@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>EVSE_Questions_Completed__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Checkbox that will be used in EVSE questions flow and will be ticked when Dealer provides inputs and clicks save.</description>
+    <label>EVSE Questions Completed</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

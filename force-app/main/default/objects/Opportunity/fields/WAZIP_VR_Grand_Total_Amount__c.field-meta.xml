@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WAZIP_VR_Grand_Total_Amount__c</fullName>
+    <description>Calculates Grand Total by adding Enhanced Amount and Total EVSE Amount + Adjustment_Amount__c</description>
+    <formula>/*IF(RecordType.DeveloperName = &quot;WDOT_Process&quot;,
+  IF(
+    AND(
+      NOT(ISNULL(Total_Enhanced_Amount__c)),
+      NOT(ISNULL(Amount))
+    ),
+    IF(
+      Total_Enhanced_Amount__c &gt; Amount,
+      Total_Enhanced_Amount__c + WSDOT_Total_EVSE_Amount__c ,
+      Amount + WSDOT_Total_EVSE_Amount__c
+    ),
+    NULL
+  ),
+  NULL
+)
+
+*/
+
+ IF(RecordType.DeveloperName = &quot;WDOT_Process&quot;, 
+Final_Individual_Voucher_Amount__c*  Quantity_Requested__c + WSDOT_Total_EVSE_Amount__c,
+0)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Total Enhanced Amount (or Amount) plus Total EVSE Amount plus Adjustment Amount</inlineHelpText>
+    <label>Voucher Request Grand Total Amount</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Freight_Check_Box__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>If the vehicle is not performing Drayage operations, is it being used for other freight activities? Specifically, to transport products or raw materials in bulk, including intermodal transfer to train, ship, or aircraft?
+
+Field for reporting purposes only and will not impact voucher amount.</inlineHelpText>
+    <label>Freight Vehicle</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SORE_Request_cannot_exceed_25k</fullName>
+    <active>false</active>
+    <errorConditionFormula>SORE_Voucher_Request_Amount__c &gt; 25000</errorConditionFormula>
+    <errorMessage>A voucher request cannot exceed $25,000.</errorMessage>
+</ValidationRule>

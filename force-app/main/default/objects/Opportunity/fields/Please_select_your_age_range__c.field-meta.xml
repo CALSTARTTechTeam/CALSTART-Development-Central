@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Please_select_your_age_range__c</fullName>
+    <label>Please select your age range</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>18 to 25</fullName>
+                <default>false</default>
+                <label>18 to 25</label>
+            </value>
+            <value>
+                <fullName>26 to 35</fullName>
+                <default>false</default>
+                <label>26 to 35</label>
+            </value>
+            <value>
+                <fullName>36 to 45</fullName>
+                <default>false</default>
+                <label>36 to 45</label>
+            </value>
+            <value>
+                <fullName>46 to 55</fullName>
+                <default>false</default>
+                <label>46 to 55</label>
+            </value>
+            <value>
+                <fullName>56 to 65</fullName>
+                <default>false</default>
+                <label>56 to 65</label>
+            </value>
+            <value>
+                <fullName>66 to 75</fullName>
+                <default>false</default>
+                <label>66 to 75</label>
+            </value>
+            <value>
+                <fullName>Over 75</fullName>
+                <default>false</default>
+                <label>Over 75</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

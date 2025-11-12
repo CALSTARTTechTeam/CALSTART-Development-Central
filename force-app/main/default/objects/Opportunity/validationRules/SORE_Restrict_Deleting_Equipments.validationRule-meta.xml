@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SORE_Restrict_Deleting_Equipments</fullName>
+    <active>true</active>
+    <errorConditionFormula>RecordType.DeveloperName = &apos;SORE_Voucher_Process&apos; &amp;&amp; PRIORVALUE( Number_of_Equipments__c ) &gt; Number_of_Equipments__c &amp;&amp;  Eligible_Cartridge_Amount__c &lt; 0 &amp;&amp;   Eligible_Backpack_Amount__c &lt; 0</errorConditionFormula>
+    <errorMessage>Please removing the Batteries first before removing the equipment</errorMessage>
+</ValidationRule>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Mailing_Address_same_as_Vehicle_Domicile__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Is the Dealership Entity Address the same as the Dealership&apos;s Physical Address?</description>
+    <inlineHelpText>Is the Dealership Entity Address the same as the Dealership&apos;s Physical Address?</inlineHelpText>
+    <label>Entity Address Same as Physical</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

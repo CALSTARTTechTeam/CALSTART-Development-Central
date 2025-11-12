@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WSDOT_Only_More_3_years_Lease</fullName>
+    <active>true</active>
+    <errorConditionFormula>ISPICKVAL( Do_you_have_a_lease_of_greater_than_3_y__c , &quot;No&quot;)&amp;&amp; RecordType.DeveloperName = &quot;WDOT_Process&quot;</errorConditionFormula>
+    <errorMessage>You must have a lease greater than 3 years to proceed.</errorMessage>
+</ValidationRule>

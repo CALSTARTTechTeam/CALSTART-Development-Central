@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Eligible_Quantity__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(Eligible_Quantity_Backend__c = 100, &apos;Not Applicable&apos;, TEXT(Eligible_Quantity_Backend__c) )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Eligible Quantity</label>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

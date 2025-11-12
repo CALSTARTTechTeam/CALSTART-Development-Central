@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WSDOT_VR_Ready_to_Submit__c</fullName>
+    <description>WSDOT Dealer completed all steps and ready to be Submitted.</description>
+    <formula>AND(
+Vehicle_Completed__c,
+Request_Questions_Completed__c,
+OR(
+!ISPICKVAL(Are_you_requesting_EVSE__c, &quot;Yes&quot;),
+AND (EVSE_Questions_Completed__c,ISPICKVAL(Are_you_requesting_EVSE__c, &quot;Yes&quot;))
+),
+VR_Documents_Completed__c,
+T_C_Reviewed_by_Dealer__c
+
+)</formula>
+    <label>WSDOT VR Ready to Submit</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

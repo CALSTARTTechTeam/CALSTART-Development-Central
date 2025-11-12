@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WAZIP_VPT_Verification_Completed__c</fullName>
+    <formula>AND(
+    OR(ISPICKVAL(WAZIP_PO_Verified__c, &quot;Yes&quot;), ISPICKVAL(WAZIP_PO_Verified__c, &quot;N/A&quot;)),
+    OR(ISPICKVAL(WAZIP_Drayage_Operator_Verified__c, &quot;Yes&quot;), ISPICKVAL(WAZIP_Drayage_Operator_Verified__c, &quot;N/A&quot;)),
+    OR(ISPICKVAL(WAZIP_Small_Business_Verified__c, &quot;Yes&quot;), ISPICKVAL(WAZIP_Small_Business_Verified__c, &quot;N/A&quot;)),
+    OR(ISPICKVAL(WAZIP_Non_Profit_Verified__c, &quot;Yes&quot;), ISPICKVAL(WAZIP_Non_Profit_Verified__c, &quot;N/A&quot;)),
+    OR(ISPICKVAL(WAZIP_Veteran_Owned_Business_Verified__c, &quot;Yes&quot;), ISPICKVAL(WAZIP_Veteran_Owned_Business_Verified__c, &quot;N/A&quot;)),
+    OR(ISPICKVAL(WAZIP_OMWBE_State_Certification_Verified__c, &quot;Yes&quot;), ISPICKVAL(WAZIP_OMWBE_State_Certification_Verified__c, &quot;N/A&quot;)),
+    OR(ISPICKVAL(WAZIP_Tribal_Owned_Business_Verified__c, &quot;Yes&quot;), ISPICKVAL(WAZIP_Tribal_Owned_Business_Verified__c, &quot;N/A&quot;)),
+    OR(ISPICKVAL(WAZIP_USDOT_Verified__c, &quot;Yes&quot;), ISPICKVAL(WAZIP_USDOT_Verified__c, &quot;N/A&quot;)),
+    OR(ISPICKVAL(UBI_Verified__c, &quot;Yes&quot;), ISPICKVAL(UBI_Verified__c, &quot;N/A&quot;)),
+    OR(ISPICKVAL(WAZIP_Domicile_Address_Verified__c, &quot;Yes&quot;), ISPICKVAL(WAZIP_Domicile_Address_Verified__c, &quot;N/A&quot;)),
+    OR(ISPICKVAL(WAZIP_Signed_T_Cs_Signatures_Verified__c, &quot;Yes&quot;), ISPICKVAL(WAZIP_Signed_T_Cs_Signatures_Verified__c, &quot;N/A&quot;)),
+    OR(ISPICKVAL(WAZIP_Purchaser_Caps_Not_Exceeded__c, &quot;Yes&quot;), ISPICKVAL(WAZIP_Purchaser_Caps_Not_Exceeded__c, &quot;N/A&quot;)),
+    OR(ISPICKVAL(WAZIP_EVSE_Eligible_Model_Verified__c, &quot;Yes&quot;), ISPICKVAL(WAZIP_EVSE_Eligible_Model_Verified__c, &quot;N/A&quot;))
+)</formula>
+    <label>VPT Verification Completed</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

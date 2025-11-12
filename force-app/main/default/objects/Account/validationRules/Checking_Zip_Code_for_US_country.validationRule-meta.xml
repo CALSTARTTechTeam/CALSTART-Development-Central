@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Checking_Zip_Code_for_US_country</fullName>
+    <active>true</active>
+    <description>if US =&gt; zip code only 5 digits</description>
+    <errorConditionFormula>if ( BillingCountry = &quot;United States&quot; , 
+!REGEX( BillingPostalCode, &apos;^[0-9]{5}(?:\\-[0-9]{4})?$&apos; ), false)</errorConditionFormula>
+    <errorMessage>For the United States, the ZIP/Postal Code should be 5 digits.</errorMessage>
+</ValidationRule>

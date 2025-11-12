@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Dealer_Voucher_Request_Form__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Triggers deal to be emailed Voucher Request Form via Formstack documents.</description>
+    <inlineHelpText>Automation triggers deal to be emailed Purchaser Form via Formstack documents.  
+
+If the purchaser does not receive the form, copy-paste the URL for the purchaser form into an email message and send to them. They are also advised to check their junk folder and contact their I.T. department.</inlineHelpText>
+    <label>Purchaser Form Sent</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

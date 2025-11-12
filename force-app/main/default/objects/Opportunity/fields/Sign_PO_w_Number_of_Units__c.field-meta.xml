@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sign_PO_w_Number_of_Units__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Tetra Tech checklist to validate signed purchase order with number of units.</inlineHelpText>
+    <label>Sign PO w Number of Units</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

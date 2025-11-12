@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>DBE_Certified_Minor_Business_Enterprise__c</fullName>
+    <label>DBE Certified Minor Business Enterprise</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>MBE - Minority Business Enterprise (owned by minorities)</fullName>
+                <default>false</default>
+                <label>MBE - Minority Business Enterprise (owned by minorities)</label>
+            </value>
+            <value>
+                <fullName>MWBE- Minority Women’s Business Enterprise (owned by minority women)</fullName>
+                <default>false</default>
+                <label>MWBE- Minority Women’s Business Enterprise (owned by minority women)</label>
+            </value>
+            <value>
+                <fullName>WBE – Women&apos;s Business Enterprise (owned by women)</fullName>
+                <default>false</default>
+                <label>WBE – Women&apos;s Business Enterprise (owned by women)</label>
+            </value>
+            <value>
+                <fullName>CBE – Combination Business Enterprise (owned by women and minorities)</fullName>
+                <default>false</default>
+                <label>CBE – Combination Business Enterprise (owned by women and minorities)</label>
+            </value>
+            <value>
+                <fullName>SEDBE - Socially and Economically Disadvantaged Business Enterprise (owned by non-minority men who are found to be socially and economically disadvantaged on a case-by-case basis)</fullName>
+                <default>false</default>
+                <label>SEDBE - Socially and Economically Disadvantaged Business Enterprise (owned by non-minority men who are found to be socially and economically disadvantaged on a case-by-case basis)</label>
+            </value>
+            <value>
+                <fullName>PWSBE - Public Works Small Business Enterprise - race and gender-neutral certification for small businesses owned by economically disadvantaged individuals</fullName>
+                <default>false</default>
+                <label>PWSBE - Public Works Small Business Enterprise - race and gender-neutral certification for small businesses owned by economically disadvantaged individuals</label>
+            </value>
+            <value>
+                <fullName>LGBTQ</fullName>
+                <default>false</default>
+                <label>LGBTQ</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

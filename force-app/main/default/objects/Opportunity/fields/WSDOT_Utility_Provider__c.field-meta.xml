@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WSDOT_Utility_Provider__c</fullName>
+    <description>List of Utility Providers in WA state to be picked by WSDOT Dealers via VR Questions Flow</description>
+    <label>Utility Provider</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Alden Mutual Light Co Inc</fullName>
+                <default>false</default>
+                <label>Alden Mutual Light Co Inc</label>
+            </value>
+            <value>
+                <fullName>Avista Corporation</fullName>
+                <default>false</default>
+                <label>Avista Corporation</label>
+            </value>
+            <value>
+                <fullName>Asotin County PUD</fullName>
+                <default>false</default>
+                <label>Asotin County PUD</label>
+            </value>
+            <value>
+                <fullName>Benton County PUD</fullName>
+                <default>false</default>
+                <label>Benton County PUD</label>
+            </value>
+            <value>
+                <fullName>Blaine City Light</fullName>
+                <default>false</default>
+                <label>Blaine City Light</label>
+            </value>
+            <value>
+                <fullName>Centralia City Light</fullName>
+                <default>false</default>
+                <label>Centralia City Light</label>
+            </value>
+            <value>
+                <fullName>Chelan County PUD</fullName>
+                <default>false</default>
+                <label>Chelan County PUD</label>
+            </value>
+            <value>
+                <fullName>Cheney Power</fullName>
+                <default>false</default>
+                <label>Cheney Power</label>
+            </value>
+            <value>
+                <fullName>City of Cashmere</fullName>
+                <default>false</default>
+                <label>City of Cashmere</label>
+            </value>
+            <value>
+                <fullName>City of Chewelah, Electric Department</fullName>
+                <default>false</default>
+                <label>City of Chewelah, Electric Department</label>
+            </value>
+            <value>
+                <fullName>City of Cheney</fullName>
+                <default>false</default>
+                <label>City of Cheney</label>
+            </value>
+            <value>
+                <fullName>City of Coulee Dam Light Dept</fullName>
+                <default>false</default>
+                <label>City of Coulee Dam Light Dept</label>
+            </value>
+            <value>
+                <fullName>City of Ellensburg</fullName>
+                <default>false</default>
+                <label>City of Ellensburg</label>
+            </value>
+            <value>
+                <fullName>City of McCleary</fullName>
+                <default>false</default>
+                <label>City of McCleary</label>
+            </value>
+            <value>
+                <fullName>City of Milton</fullName>
+                <default>false</default>
+                <label>City of Milton</label>
+            </value>
+            <value>
+                <fullName>City of Richland</fullName>
+                <default>false</default>
+                <label>City of Richland</label>
+            </value>
+            <value>
+                <fullName>City of Sumas</fullName>
+                <default>false</default>
+                <label>City of Sumas</label>
+            </value>
+            <value>
+                <fullName>Clallam County PUD</fullName>
+                <default>false</default>
+                <label>Clallam County PUD</label>
+            </value>
+            <value>
+                <fullName>Clark County PUD</fullName>
+                <default>false</default>
+                <label>Clark County PUD</label>
+            </value>
+            <value>
+                <fullName>Clearwater Power</fullName>
+                <default>false</default>
+                <label>Clearwater Power</label>
+            </value>
+            <value>
+                <fullName>Columbia REA</fullName>
+                <default>false</default>
+                <label>Columbia REA</label>
+            </value>
+            <value>
+                <fullName>Cowlitz County PUD</fullName>
+                <default>false</default>
+                <label>Cowlitz County PUD</label>
+            </value>
+            <value>
+                <fullName>Douglas County PUD</fullName>
+                <default>false</default>
+                <label>Douglas County PUD</label>
+            </value>
+            <value>
+                <fullName>Elmhurst Power &amp; Light Co</fullName>
+                <default>false</default>
+                <label>Elmhurst Power &amp; Light Co</label>
+            </value>
+            <value>
+                <fullName>Ferry County PUD</fullName>
+                <default>false</default>
+                <label>Ferry County PUD</label>
+            </value>
+            <value>
+                <fullName>Franklin County PUD</fullName>
+                <default>false</default>
+                <label>Franklin County PUD</label>
+            </value>
+            <value>
+                <fullName>Grant County PUD</fullName>
+                <default>false</default>
+                <label>Grant County PUD</label>
+            </value>
+            <value>
+                <fullName>Grays Harbor County PUD</fullName>
+                <default>false</default>
+                <label>Grays Harbor County PUD</label>
+            </value>
+            <value>
+                <fullName>Inland Power &amp; Light</fullName>
+                <default>false</default>
+                <label>Inland Power &amp; Light</label>
+            </value>
+            <value>
+                <fullName>Jefferson County PUD</fullName>
+                <default>false</default>
+                <label>Jefferson County PUD</label>
+            </value>
+            <value>
+                <fullName>Kitsap County PUD</fullName>
+                <default>false</default>
+                <label>Kitsap County PUD</label>
+            </value>
+            <value>
+                <fullName>Kittitas County PUD</fullName>
+                <default>false</default>
+                <label>Kittitas County PUD</label>
+            </value>
+            <value>
+                <fullName>Klickitat County PUD</fullName>
+                <default>false</default>
+                <label>Klickitat County PUD</label>
+            </value>
+            <value>
+                <fullName>Kootenai Electric Cooperative Inc</fullName>
+                <default>false</default>
+                <label>Kootenai Electric Cooperative Inc</label>
+            </value>
+            <value>
+                <fullName>Lakeview Light &amp; Power</fullName>
+                <default>false</default>
+                <label>Lakeview Light &amp; Power</label>
+            </value>
+            <value>
+                <fullName>Mason County PUD #1</fullName>
+                <default>false</default>
+                <label>Mason County PUD #1</label>
+            </value>
+            <value>
+                <fullName>Mason County PUD #3</fullName>
+                <default>false</default>
+                <label>Mason County PUD #3</label>
+            </value>
+            <value>
+                <fullName>Modern Electric Water Company</fullName>
+                <default>false</default>
+                <label>Modern Electric Water Company</label>
+            </value>
+            <value>
+                <fullName>Nespelem Valley Electric Cooperative</fullName>
+                <default>false</default>
+                <label>Nespelem Valley Electric Cooperative</label>
+            </value>
+            <value>
+                <fullName>Ohop Mutual Light Co</fullName>
+                <default>false</default>
+                <label>Ohop Mutual Light Co</label>
+            </value>
+            <value>
+                <fullName>Okanogan County Electric Co-op</fullName>
+                <default>false</default>
+                <label>Okanogan County Electric Co-op</label>
+            </value>
+            <value>
+                <fullName>Okanogan PUD</fullName>
+                <default>false</default>
+                <label>Okanogan PUD</label>
+            </value>
+            <value>
+                <fullName>Orcas Power and Light</fullName>
+                <default>false</default>
+                <label>Orcas Power and Light</label>
+            </value>
+            <value>
+                <fullName>Pacific County PUD</fullName>
+                <default>false</default>
+                <label>Pacific County PUD</label>
+            </value>
+            <value>
+                <fullName>Pacific Power</fullName>
+                <default>false</default>
+                <label>Pacific Power</label>
+            </value>
+            <value>
+                <fullName>Parkland Light &amp; Power</fullName>
+                <default>false</default>
+                <label>Parkland Light &amp; Power</label>
+            </value>
+            <value>
+                <fullName>Pend Oreille PUD</fullName>
+                <default>false</default>
+                <label>Pend Oreille PUD</label>
+            </value>
+            <value>
+                <fullName>Peninsula Light Company</fullName>
+                <default>false</default>
+                <label>Peninsula Light Company</label>
+            </value>
+            <value>
+                <fullName>Port Angeles City Light</fullName>
+                <default>false</default>
+                <label>Port Angeles City Light</label>
+            </value>
+            <value>
+                <fullName>Puget Sound Energy</fullName>
+                <default>false</default>
+                <label>Puget Sound Energy</label>
+            </value>
+            <value>
+                <fullName>Seattle City Light</fullName>
+                <default>false</default>
+                <label>Seattle City Light</label>
+            </value>
+            <value>
+                <fullName>Skamania PUD</fullName>
+                <default>false</default>
+                <label>Skamania PUD</label>
+            </value>
+            <value>
+                <fullName>Snohomish County PUD</fullName>
+                <default>false</default>
+                <label>Snohomish County PUD</label>
+            </value>
+            <value>
+                <fullName>Tacoma Power</fullName>
+                <default>false</default>
+                <label>Tacoma Power</label>
+            </value>
+            <value>
+                <fullName>Tanner Electric Cooperative</fullName>
+                <default>false</default>
+                <label>Tanner Electric Cooperative</label>
+            </value>
+            <value>
+                <fullName>Town of Eatonville</fullName>
+                <default>false</default>
+                <label>Town of Eatonville</label>
+            </value>
+            <value>
+                <fullName>Town of Ruston</fullName>
+                <default>false</default>
+                <label>Town of Ruston</label>
+            </value>
+            <value>
+                <fullName>Town of Steilacoom</fullName>
+                <default>false</default>
+                <label>Town of Steilacoom</label>
+            </value>
+            <value>
+                <fullName>Vera Water &amp; Power</fullName>
+                <default>false</default>
+                <label>Vera Water &amp; Power</label>
+            </value>
+            <value>
+                <fullName>Wahkiakum County PUD</fullName>
+                <default>false</default>
+                <label>Wahkiakum County PUD</label>
+            </value>
+            <value>
+                <fullName>Whatcom County PUD</fullName>
+                <default>false</default>
+                <label>Whatcom County PUD</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

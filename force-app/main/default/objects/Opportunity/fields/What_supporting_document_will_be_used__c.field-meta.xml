@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>What_supporting_document_will_be_used__c</fullName>
+    <label>What supporting document will be used</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Contractor License</fullName>
+                <default>false</default>
+                <label>Contractor License</label>
+            </value>
+            <value>
+                <fullName>Secretary of State Entity</fullName>
+                <default>false</default>
+                <label>Secretary of State Entity</label>
+            </value>
+            <value>
+                <fullName>Business Card</fullName>
+                <default>false</default>
+                <label>Business Card</label>
+            </value>
+            <value>
+                <fullName>Business License</fullName>
+                <default>false</default>
+                <label>Business License</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

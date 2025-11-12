@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WSDOT_Cannot_Submit_more_10_quantity_Req</fullName>
+    <active>true</active>
+    <description>Dealers can not submit more than 10 vehicles requested in one submission.</description>
+    <errorConditionFormula>IF( RecordType.DeveloperName = &quot;WDOT_Process&quot; &amp;&amp; Quantity_Requested__c &gt;10, true, false)</errorConditionFormula>
+    <errorMessage>Dealers can not submit more than 10 equipment in one submission.</errorMessage>
+</ValidationRule>

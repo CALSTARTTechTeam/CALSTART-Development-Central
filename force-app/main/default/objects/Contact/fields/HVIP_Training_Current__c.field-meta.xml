@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>HVIP_Training_Current__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Shows HVIP Dealers with up-to-date training</description>
+    <inlineHelpText>Check box if HVIP Dealers has up-to-date training</inlineHelpText>
+    <label>HVIP Training Current</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Checkbox</type>
+</CustomField>

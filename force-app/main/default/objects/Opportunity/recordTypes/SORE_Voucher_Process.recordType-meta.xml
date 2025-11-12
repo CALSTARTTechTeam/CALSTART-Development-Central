@@ -1,0 +1,2355 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SORE_Voucher_Process</fullName>
+    <active>true</active>
+    <businessProcess>SORE Voucher Request Process</businessProcess>
+    <compactLayoutAssignment>SORE_Dealer_Banner</compactLayoutAssignment>
+    <label>SORE Voucher Process</label>
+    <picklistValues>
+        <picklist>AQ_District__c</picklist>
+        <values>
+            <fullName>Amador County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Antelope Valley AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bay Area AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Butte County AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Calaveras County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Colusa County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eastern Kern APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>El Dorado County AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Feather River AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Glenn County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Great Basin Unified APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Imperial County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lake County AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lassen County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mariposa County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mendocino County AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Modoc County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mojave Desert AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Monterey Bay Air Resources District</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>North Coast Unified AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Northern Sierra AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Northern Sonoma County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Placer County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sacramento Metro AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>San Diego County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>San Joaquin Valley APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>San Luis Obispo County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Santa Barbara County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shasta County AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Siskiyou County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>South Coast AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tehama County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tuolumne County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ventura County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yolo-Solano AQMD</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Additional_Funding_Ask_EVSE__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Additional_Funding_Ask__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Air_District__c</picklist>
+        <values>
+            <fullName>Antelope Valley AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bay Area AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eastern Kern APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Feather River AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Glenn County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Great Basin Unified APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Imperial County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lake County AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lassen County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mariposa County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mendocino County AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Modoc County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mojave Desert AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Monterey Bay Unified APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>North Coast Unified AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Northern Sierra Unified AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Northern Sonoma APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Placer County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sacramento Metro AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>San Diego County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>San Joaquin Unified APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>San Joaquin Unified AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>San Luis Obispo County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Santa Barbara County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shasta County AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Siskiyou County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>South Coast AQMD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tehama County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trinity Public Utilities District %28PUD%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tuolumne County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ventura County APCD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yolo-Solano AQMD</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Annual_Revenue_Over_50_Million__c</picklist>
+        <values>
+            <fullName>%3E%2415 Million</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>%3E%245 Million and %E2%89%A4 %2415 Million</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>%E2%89%A4%245 Million</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Are_you_OMWBE_State_Certified__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Are_you_a_public_entity__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Are_you_requesting_EVSE__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Business_Classification__c</picklist>
+        <values>
+            <fullName>Micro-Business</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Small Business</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sole Proprietor</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Business_has_non_profit_status__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Can_you_understand_and_access_project_in__c</picklist>
+        <values>
+            <fullName>No%2C I require translation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes%2C I understand English well enough</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Cancellation_reason__c</picklist>
+        <values>
+            <fullName>Duplicate request</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Exceeds Purchaser Equipment Limit%3A PME</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Failure to Sign Redemption Form</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Failure to sign Terms %26 Conditions</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Funding%2FFinancial issues</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ineligible Purchaser</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Invalid Document Provided</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Past expiration date</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Purchaser Funding Cap</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Purchaser Requested Cancellation - Equipment Add-On Unavailable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Purchaser requested cancellation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Submitted before application window opened</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unable to Verify Eligibility</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Unresponsive to follow up</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Waitlisted - Not Selected for Funding</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Categories_of_certified_business_type__c</picklist>
+        <values>
+            <fullName>CBE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LGBTQ</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MBE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MWBE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PWSBE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SEDBE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WBE</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Close_Won_Reason__c</picklist>
+        <values>
+            <fullName>Fully Redeemed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Partially Redeemed</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>County__c</picklist>
+        <values>
+            <fullName>Alameda County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Alpine County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Amador County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Butte County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Calaveras County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Colusa County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contra Costa County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Del Norte County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>El Dorado County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fresno County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Glenn County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Humboldt County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Imperial County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Inyo County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kern County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kings County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lake County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lassen County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Los Angeles County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Madera County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Marin County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mariposa County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mendocino County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Merced County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Modoc County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mono County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Monterey County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Napa County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nevada County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Orange County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Placer County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plumas County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Riverside County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sacramento County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>San Benito County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>San Bernardino County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>San Diego County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>San Francisco</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>San Joaquin County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>San Luis Obispo County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>San Mateo County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Santa Barbara County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Santa Clara County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Santa Cruz County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shasta County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sierra County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Siskiyou County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Solano County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sonoma County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Stanislaus County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sutter County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tehama County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trinity County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tulare County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tuolumne County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ventura County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yolo County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yuba County</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>DAC_AB1550__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>DAC_category_SB535__c</picklist>
+        <values>
+            <fullName>CalEnviroScreen 3%2E0 Disadvantaged Communities Only</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CalEnviroScreen 4%2E0 Top 25%25</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Disadvantaged_Business_Enterprise__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Not Applicable - public entity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Do_you_have_a_lease_of_greater_than_3_y__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Do_you_own_or_lease_the_land_EVSE__c</picklist>
+        <values>
+            <fullName>Lease</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Own</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Domicile_address_disadvantaged_Community__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Domicile_address_the_same_from_account__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ForecastCategoryName</picklist>
+        <values>
+            <fullName>Best Case</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Closed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Omitted</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pipeline</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Freight_Vehicle_Picklist__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Funding_Status__c</picklist>
+        <values>
+            <fullName>Not Secured</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Secured</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Waitlist</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Have_you_contacted_your_utility_provider__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Have_you_previously_received_support__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>How_do_you_identify__c</picklist>
+        <values>
+            <fullName>Asian or Pacific Islander</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Black%2C African American%2C or African</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Caucasian or White</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Indigenous or Native American</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Latino%2C Latina%2C Latinx%2C or Latine</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Middle Eastern</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Is_Purchaser_Small_Business__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Is_your_business_Tribal_owned__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Is_your_business_veteran_owned__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>LeadSource</picklist>
+        <values>
+            <fullName>Advertisement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Customer Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Employee Referral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Google AdWords</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Partner</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Purchased List</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trade Show</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Webinar</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Website</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Low_Income_AB1550__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Number_of_Employees__c</picklist>
+        <values>
+            <fullName>%3E 100 Employees</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>%E2%89%A4 100 Employees</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Operating_for_at_least_1_year__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Option_1_Infrastructure_Type__c</picklist>
+        <values>
+            <fullName>Electric Charger %3C 50 kW</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Electric Charger %E2%89%A5 50 kW</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Forklift Charging %3C 50 kW</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Forklift Charging %E2%89%A5 50 kW with %3E 20%2C000 Pound Lift Capacity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Forklift Charging %E2%89%A5 50 kW with %E2%89%A4 20%2C000 Pound Lift Capacity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hydrogen Fueling %28except TRU%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TRU Charging at Any kW</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TRU Hydrogen Fueling</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Option_2_Infrastructure_Type__c</picklist>
+        <values>
+            <fullName>Electric Charger %3C 50 kW</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Electric Charger %E2%89%A5 50 kW</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Forklift Charging %3C 50 kW</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Forklift Charging %E2%89%A5 50 kW with %3E 20%2C000 Pound Lift Capacity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Forklift Charging %E2%89%A5 50 kW with %E2%89%A4 20%2C000 Pound Lift Capacity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hydrogen Fueling %28except TRU%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TRU Charging at Any kW</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TRU Hydrogen Fueling</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Option_3_Infrastructure_Type__c</picklist>
+        <values>
+            <fullName>Electric Charger %3C 50 kW</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Electric Charger %E2%89%A5 50 kW</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Forklift Charging %3C 50 kW</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Forklift Charging %E2%89%A5 50 kW with %3E 20%2C000 Pound Lift Capacity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Forklift Charging %E2%89%A5 50 kW with %E2%89%A4 20%2C000 Pound Lift Capacity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hydrogen Fueling %28except TRU%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TRU Charging at Any kW</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TRU Hydrogen Fueling</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Personal_Identification__c</picklist>
+        <values>
+            <fullName>Drivers License</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>State Issued ID</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Please_select_your_age_range__c</picklist>
+        <values>
+            <fullName>18 to 25</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>26 to 35</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>36 to 45</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>46 to 55</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>56 to 65</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>66 to 75</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Over 75</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Please_select_your_gender__c</picklist>
+        <values>
+            <fullName>Female</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Male</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-Binary</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Port_of_Los_Angeles_Drayage__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Professional_Identification__c</picklist>
+        <values>
+            <fullName>California Secretary of State Entity Number</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Landscape Contractor License Number</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Public_School_Dst__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Public_transit_agency_Public_School_Dst__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SORE_Number_of_Employees__c</picklist>
+        <values>
+            <fullName>%3E 10 to %E2%89%A4 25</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>%3E 100</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>%3E 25 to %E2%89%A4 100</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>%3E 5 to %E2%89%A4 10</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>%E2%89%A4 5</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SORE_Small_Business_Attestation__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sore_Annual_Revenue__c</picklist>
+        <values>
+            <fullName>%3E %241 Million to %E2%89%A4 %242%2E5 Million</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>%3E %24100%2C000 to %E2%89%A4 %24500%2C000</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>%3E %2415 Million</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>%3E %242%2E5 Million to %E2%89%A4 %245 Million</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>%3E %245 Million to %E2%89%A4 %2410 Million</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>%3E %24500%2C000 to %E2%89%A4 %241 Million</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>%3E 10 Million to %E2%89%A4 %2415 Million</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>%E2%89%A4 %24100%2C000</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Tribal_Community__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>Existing Business</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Business</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type_of_EVSE__c</picklist>
+        <values>
+            <fullName>%E2%89%A450kW EV Port</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>%E2%89%A5351kW EV Port</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>151kW - 350kW EV Port</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>51kW - 150kW EV Port</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hydrogen Dispenser</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type_of_Government_or_Public_Agency__c</picklist>
+        <values>
+            <fullName>City</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>County</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Municipal Corporation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Municipality</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Special Purpose District</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>State Agency</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tribal Nation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Utility</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>UBI_Verified__c</picklist>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Utility_Type__c</picklist>
+        <values>
+            <fullName>IOU</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>POU</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>REC</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Utility__c</picklist>
+        <values>
+            <fullName>Administrative Offices</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Alameda Municipal Power</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Anaheim%2C City of</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Anza Electric Cooperative%2C Inc%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Azusa Light and Water</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Banning%2C City of</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bear Valley Electric Service %28BVES%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Biggs Municipal Utilities</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Burbank Water and Power</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CCSF %28also called the Power Enterprise of the</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cerritos Electric Utility</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cerritos%2C City of</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>City of Industry</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Colton Public Utilities</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Corona%2C City of</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Department of Water and Power</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eastside Power Authority</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Electric Department</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Glendale Water and Power</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gridley Electric Utility</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Healdsburg%2C City of%2C Electric Department</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Imperial Irrigation District %28IID%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kirkwood Meadows Public Utility District</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lassen Municipal Utility District</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lathrop Irrigation District</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Liberty Utilities %28a%2Ek%2Ea%2E CalPeco for California Pacific Electric Co%2E%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lodi Electric Utility</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lompoc%2C City of%2C Electric Division</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Los Angeles Department of Water %26 Power %28LADWP%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Merced Irrigation District %28MeID%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Metropolitan Water District of So%2E Cal%2E %28MWD%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Modesto Irrigation District %28MID%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Moreno Valley Utility %28MVU%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Needles%2C City of %28Public Utility Authority%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PacifiCorp</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pacific Gas and Electric Company %28PG%26E%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Palo Alto%2C City of%2C Utilities Department</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pasadena Water and Power</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pittsburg%2C City of</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plumas-Sierra Rural Electric Cooperative</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Port of Oakland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Port of Stockton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Power and Water Resources Pooling Authority %28PWRPA%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Public Utilities Department</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Publicly Owned LSEs Including Publicly Owned Utilities %28POUs%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rancho Cucamonga Municipal Utility</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Redding Electric Utility</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Riverside%2C City of</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Roseville Electric</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rural Electric Cooperatives</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sacramento Municipal Utility District %28SMUD%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>San Diego Gas %26 Electric %28SDG%26E%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>San Francisco Public Utilities Commission%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shasta Lake%2C City of</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shelter Cove Resort Improvement District</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Silicon Valley Power %28SVP%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Southern California Edison %28SCE%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Surprise Valley Electrification Corporation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Turlock Irrigation District %28TID%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ukiah%2C City of</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Valley Electric Association%2C Inc%2E</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vernon%2C City of</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Victorville Municipal Utilities Services</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Utility_to_provide_power_for_equipment__c</picklist>
+        <values>
+            <fullName>Anaheim</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Azusa</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Burbank</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>City of Vernon</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Colton Electric</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>East Side Power</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Glendale</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Imperial Irrigation District</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lodi Electric Power</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Los Angeles DWP</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Modesto Irrigation District</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PacifiCorp</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pacific Gas %26 Electric</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pasadena</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Port of Oakland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Redding</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Riverside</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Roseville</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sacramento Municipal %28SMUD%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>San Diego Gas %26 Electric</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Southern California Edison</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Turlock Irrigation District</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Victorville</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Vehicle_performing_Drayage_operations__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Vehicles_be_used_as_a_rental__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Vocation__c</picklist>
+        <values>
+            <fullName>Bus - Heavy Duty%2FTransit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bus - Medium Duty</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bus - School</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Panel%2F Step%2F Cargo Van</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Refuse</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Truck - Straight</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Truck - Tractor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Utility Boom Vehicle</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>WAZIP_1_Year_WA_Established_Business__c</picklist>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>WAZIP_Domicile_Address_Verified__c</picklist>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>WAZIP_Drayage_Operator_Verified__c</picklist>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>WAZIP_EVSE_Eligible_Model_Verified__c</picklist>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>WAZIP_Non_Profit_Verified__c</picklist>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>WAZIP_OMWBE_State_Certification_Verified__c</picklist>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>WAZIP_PO_Verified__c</picklist>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>WAZIP_Purchaser_Caps_Not_Exceeded__c</picklist>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>WAZIP_Signed_T_Cs_Signatures_Verified__c</picklist>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>WAZIP_Small_Business_Verified__c</picklist>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>WAZIP_Tribal_Owned_Business_Verified__c</picklist>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>WAZIP_USDOT_Verified__c</picklist>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>WAZIP_Veteran_Owned_Business_Verified__c</picklist>
+        <values>
+            <fullName>N%2FA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>WSDOT_Utility_Provider__c</picklist>
+        <values>
+            <fullName>Alden Mutual Light Co Inc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Asotin County PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Avista Corporation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Benton County PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Blaine City Light</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Centralia City Light</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chelan County PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cheney Power</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>City of Cashmere</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>City of Cheney</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>City of Chewelah%2C Electric Department</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>City of Coulee Dam Light Dept</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>City of Ellensburg</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>City of McCleary</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>City of Milton</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>City of Richland</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>City of Sumas</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Clallam County PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Clark County PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Clearwater Power</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Columbia REA</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cowlitz County PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Douglas County PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Elmhurst Power %26 Light Co</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ferry County PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Franklin County PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grant County PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grays Harbor County PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Inland Power %26 Light</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Jefferson County PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kitsap County PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kittitas County PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Klickitat County PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kootenai Electric Cooperative Inc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lakeview Light %26 Power</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mason County PUD %231</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mason County PUD %233</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Modern Electric Water Company</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nespelem Valley Electric Cooperative</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ohop Mutual Light Co</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Okanogan County Electric Co-op</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Okanogan PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Orcas Power and Light</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pacific County PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pacific Power</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Parkland Light %26 Power</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pend Oreille PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Peninsula Light Company</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Port Angeles City Light</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Puget Sound Energy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seattle City Light</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Skamania PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Snohomish County PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tacoma Power</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tanner Electric Cooperative</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Town of Eatonville</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Town of Ruston</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Town of Steilacoom</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Vera Water %26 Power</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wahkiakum County PUD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Whatcom County PUD</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>What_is_your_primary_language__c</picklist>
+        <values>
+            <fullName>Arabic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cantonese</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>English</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Farsi</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Japanese</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mandarin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Russian</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spanish</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tagalog</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>What_supporting_document_will_be_used__c</picklist>
+        <values>
+            <fullName>Business Card</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Business License</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contractor License</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Secretary of State Entity</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Will_the_vehicles_be_leased__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Would_you_like_to_be_contacted__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

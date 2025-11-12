@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ReCreate_Redeem_Equipments__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>This field is used to retrigger the flow to create Redeem Equipment&apos;s</description>
+    <label>ReCreate Redeem Equipments</label>
+    <type>Checkbox</type>
+</CustomField>

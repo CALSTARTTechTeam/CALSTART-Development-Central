@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sore_Annual_Revenue__c</fullName>
+    <label>Sore Annual Revenue</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>≤ $100,000</fullName>
+                <default>false</default>
+                <label>≤ $100,000</label>
+            </value>
+            <value>
+                <fullName>&gt; $100,000 to ≤ $500,000</fullName>
+                <default>false</default>
+                <label>&gt; $100,000 to ≤ $500,000</label>
+            </value>
+            <value>
+                <fullName>&gt; $500,000 to ≤ $1 Million</fullName>
+                <default>false</default>
+                <label>&gt; $500,000 to ≤ $1 Million</label>
+            </value>
+            <value>
+                <fullName>&gt; $1 Million to ≤ $2.5 Million</fullName>
+                <default>false</default>
+                <label>&gt; $1 Million to ≤ $2.5 Million</label>
+            </value>
+            <value>
+                <fullName>&gt; $2.5 Million to ≤ $5 Million</fullName>
+                <default>false</default>
+                <label>&gt; $2.5 Million to ≤ $5 Million</label>
+            </value>
+            <value>
+                <fullName>&gt; $5 Million to ≤ $10 Million</fullName>
+                <default>false</default>
+                <label>&gt; $5 Million to ≤ $10 Million</label>
+            </value>
+            <value>
+                <fullName>&gt; 10 Million to ≤ $15 Million</fullName>
+                <default>false</default>
+                <label>&gt; 10 Million to ≤ $15 Million</label>
+            </value>
+            <value>
+                <fullName>&gt; $15 Million</fullName>
+                <default>false</default>
+                <label>&gt; $15 Million</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

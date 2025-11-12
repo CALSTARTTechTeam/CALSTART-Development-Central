@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WAZIP_Cant_pick_more_than_one_Equipment</fullName>
+    <active>true</active>
+    <errorConditionFormula>RecordType.DeveloperName = &quot;WDOT_Process&quot; &amp;&amp; ISCHANGED( of_Types_of_Vehicles__c ) &amp;&amp; of_Types_of_Vehicles__c &gt;1</errorConditionFormula>
+    <errorMessage>You can not pick more than one Model.</errorMessage>
+</ValidationRule>

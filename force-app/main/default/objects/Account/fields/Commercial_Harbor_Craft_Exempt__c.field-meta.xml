@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Commercial_Harbor_Craft_Exempt__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Check if CHC is not needed</inlineHelpText>
+    <label>Commercial Harbor Craft Exempt</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quantity_Req_Actual_Processed_Vs__c</fullName>
+    <formula>Quantity_Requested__c  =   WAZIP_Actual_Processed_Vs__c</formula>
+    <inlineHelpText>Checkbox will be marked if Quantity requested = Actual number of Processed Vouchers</inlineHelpText>
+    <label>Quantity Req = Actual Processed Vs</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

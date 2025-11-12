@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WAZIP_VPT_Fields_before_Voucher_Created</fullName>
+    <active>true</active>
+    <description>In order to move VR to &quot;Voucher Created&quot; , all VPT Verification fields should be &quot;Yes&quot;, or &quot;N/A&quot;</description>
+    <errorConditionFormula>AND( RecordType.DeveloperName = &quot;WDOT_Process&quot;, ISCHANGED( StageName),ISPICKVAL(StageName, &quot;Voucher Created&quot;),
+				OR(
+AND(
+NOT(ISPICKVAL(WAZIP_PO_Verified__c, &quot;Yes&quot;)),
+NOT(ISPICKVAL(WAZIP_PO_Verified__c, &quot;N/A&quot;))
+),
+AND(
+NOT(ISPICKVAL(WAZIP_Drayage_Operator_Verified__c, &quot;Yes&quot;)),
+NOT(ISPICKVAL(WAZIP_Drayage_Operator_Verified__c, &quot;N/A&quot;))
+),
+AND(
+NOT(ISPICKVAL(WAZIP_Small_Business_Verified__c, &quot;Yes&quot;)),
+NOT(ISPICKVAL(WAZIP_Small_Business_Verified__c, &quot;N/A&quot;))
+),
+AND(
+NOT(ISPICKVAL(WAZIP_Non_Profit_Verified__c, &quot;Yes&quot;)),
+NOT(ISPICKVAL(WAZIP_Non_Profit_Verified__c, &quot;N/A&quot;))
+),
+AND(
+NOT(ISPICKVAL(WAZIP_Veteran_Owned_Business_Verified__c, &quot;Yes&quot;)),
+NOT(ISPICKVAL(WAZIP_Veteran_Owned_Business_Verified__c, &quot;N/A&quot;))
+),
+AND(
+NOT(ISPICKVAL(WAZIP_OMWBE_State_Certification_Verified__c, &quot;Yes&quot;)),
+NOT(ISPICKVAL(WAZIP_OMWBE_State_Certification_Verified__c, &quot;N/A&quot;))
+),
+AND(
+NOT(ISPICKVAL(WAZIP_Tribal_Owned_Business_Verified__c, &quot;Yes&quot;)),
+NOT(ISPICKVAL(WAZIP_Tribal_Owned_Business_Verified__c, &quot;N/A&quot;))
+),
+AND(
+NOT(ISPICKVAL(WAZIP_USDOT_Verified__c, &quot;Yes&quot;)),
+NOT(ISPICKVAL(WAZIP_USDOT_Verified__c, &quot;N/A&quot;))
+				),
+		AND(
+NOT(ISPICKVAL(WAZIP_Domicile_Address_Verified__c, &quot;Yes&quot;)),
+NOT(ISPICKVAL(WAZIP_Domicile_Address_Verified__c, &quot;N/A&quot;))
+),
+AND(
+NOT(ISPICKVAL(WAZIP_Signed_T_Cs_Signatures_Verified__c, &quot;Yes&quot;)),
+NOT(ISPICKVAL(WAZIP_Signed_T_Cs_Signatures_Verified__c, &quot;N/A&quot;))
+),
+AND(
+NOT(ISPICKVAL(WAZIP_Purchaser_Caps_Not_Exceeded__c, &quot;Yes&quot;)),
+NOT(ISPICKVAL(WAZIP_Purchaser_Caps_Not_Exceeded__c, &quot;N/A&quot;))
+),
+AND(
+NOT(ISPICKVAL(WAZIP_EVSE_Eligible_Model_Verified__c, &quot;Yes&quot;)),
+NOT(ISPICKVAL(WAZIP_EVSE_Eligible_Model_Verified__c, &quot;N/A&quot;))
+	),
+AND(
+NOT(ISPICKVAL(UBI_Verified__c, &quot;Yes&quot;)),
+NOT(ISPICKVAL(UBI_Verified__c, &quot;N/A&quot;))							
+								
+								
+								
+)
+)
+)</errorConditionFormula>
+    <errorMessage>In order to move Record to &quot;Voucher Created&quot; stage, please Verify all VPT Verification fields</errorMessage>
+</ValidationRule>

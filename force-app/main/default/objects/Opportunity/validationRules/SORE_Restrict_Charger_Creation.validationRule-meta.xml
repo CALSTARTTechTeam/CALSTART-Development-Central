@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SORE_Restrict_Charger_Creation</fullName>
+    <active>true</active>
+    <errorConditionFormula>Number_of_Charger_code__c  &gt; Number_of_Equipments__c &amp;&amp; RecordType.DeveloperName = &apos;SORE_Voucher_Process&apos;</errorConditionFormula>
+    <errorMessage>Number of Chargers cannot be more than number of equipments.</errorMessage>
+</ValidationRule>

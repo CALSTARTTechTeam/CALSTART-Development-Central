@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Cartridge_Amount__c</fullName>
+    <label>Total &lt; 700Wh Amount</label>
+    <summarizedField>OpportunityLineItem.Backend_Total_Amount__c</summarizedField>
+    <summaryFilterItems>
+        <field>OpportunityLineItem.Equipment_Type_Code__c</field>
+        <operation>equals</operation>
+        <value>Batteries &lt;700Wh</value>
+    </summaryFilterItems>
+    <summaryForeignKey>OpportunityLineItem.OpportunityId</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Verify_HVIP_Funding_On_PO__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Tetra Tech checklist to that verifies funding on puchase order.</inlineHelpText>
+    <label>Verify CORE Funding On PO</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

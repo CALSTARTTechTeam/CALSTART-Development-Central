@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Verify_DAC_Fleet_size_Annual_Rev__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Changed label from Verify DAC: Fleet size &amp; Annual Rev per TT</description>
+    <inlineHelpText>Tetra Tech verification if DAC has correct fleet size and if annual revenue meets requirement.</inlineHelpText>
+    <label>Verify DAC Eligibility: Fleet size &amp; Rev</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

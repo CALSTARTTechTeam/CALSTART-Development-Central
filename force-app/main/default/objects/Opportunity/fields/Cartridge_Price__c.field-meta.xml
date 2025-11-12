@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cartridge_Price__c</fullName>
+    <label>Cartridge Price</label>
+    <summarizedField>OpportunityLineItem.ListPrice</summarizedField>
+    <summaryFilterItems>
+        <field>OpportunityLineItem.Equipment_Type_Code__c</field>
+        <operation>equals</operation>
+        <value>Batteries &lt;700Wh</value>
+    </summaryFilterItems>
+    <summaryForeignKey>OpportunityLineItem.OpportunityId</summaryForeignKey>
+    <summaryOperation>min</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Summary</type>
+</CustomField>

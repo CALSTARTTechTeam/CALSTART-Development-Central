@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Enhanced_Amount__c</fullName>
+    <description>Checks if any of the enhanced amount fields is not null, then multiplies non-null amount by Quantity Requested</description>
+    <formula>IF(RecordType.DeveloperName  = &quot;WDOT_Process&quot;&amp;&amp;  Enhanced_Trigger__c,
+  IF(ISPICKVAL(Vehicle__r.Vehicle_Equipment_Condition__c, &quot;New&quot; ), WAZIP_Enhanced_Amount_New__c * Quantity_Requested__c,  IF(ISPICKVAL(Vehicle__r.Vehicle_Equipment_Condition__c, &quot;Conversion&quot; ), WAZIP_Enhanced_Amount_Conversion__c * Quantity_Requested__c, 
+ IF(ISPICKVAL(Vehicle__r.Vehicle_Equipment_Condition__c, &quot;Used&quot;), WAZIP_Enhanced_Amount_Used__c * Quantity_Requested__c, 0) 
+
+) 
+
+), 
+
+
+
+0)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Enhanced Amount (New or Used or Conversion) * Quantity Requested</inlineHelpText>
+    <label>Total Enhanced Amount</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Currency</type>
+</CustomField>

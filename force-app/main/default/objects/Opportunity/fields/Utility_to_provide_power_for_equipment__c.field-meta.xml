@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Utility_to_provide_power_for_equipment__c</fullName>
+    <inlineHelpText>Use link - https://cecgis-caenergy.opendata.arcgis.com/apps/california-electric-infrastructure-app/explore, Select the “Layer List” icon (second from left), check the Electric Load Servicing Entities boxes (clear all others), then type the vehicle domicile address in the search bar. Information will pop up including the name of the utility that services this property.</inlineHelpText>
+    <label>Utility to provide power for equipment</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>PacifiCorp</fullName>
+                <default>false</default>
+                <label>PacifiCorp</label>
+            </value>
+            <value>
+                <fullName>San Diego Gas &amp; Electric</fullName>
+                <default>false</default>
+                <label>San Diego Gas &amp; Electric</label>
+            </value>
+            <value>
+                <fullName>Southern California Edison</fullName>
+                <default>false</default>
+                <label>Southern California Edison</label>
+            </value>
+            <value>
+                <fullName>Pacific Gas &amp; Electric</fullName>
+                <default>false</default>
+                <label>Pacific Gas &amp; Electric</label>
+            </value>
+            <value>
+                <fullName>Los Angeles DWP</fullName>
+                <default>false</default>
+                <label>Los Angeles DWP</label>
+            </value>
+            <value>
+                <fullName>Pasadena</fullName>
+                <default>false</default>
+                <label>Pasadena</label>
+            </value>
+            <value>
+                <fullName>Glendale</fullName>
+                <default>false</default>
+                <label>Glendale</label>
+            </value>
+            <value>
+                <fullName>Anaheim</fullName>
+                <default>false</default>
+                <label>Anaheim</label>
+            </value>
+            <value>
+                <fullName>Azusa</fullName>
+                <default>false</default>
+                <label>Azusa</label>
+            </value>
+            <value>
+                <fullName>Burbank</fullName>
+                <default>false</default>
+                <label>Burbank</label>
+            </value>
+            <value>
+                <fullName>Sacramento Municipal (SMUD)</fullName>
+                <default>false</default>
+                <label>Sacramento Municipal (SMUD)</label>
+            </value>
+            <value>
+                <fullName>East Side Power</fullName>
+                <default>false</default>
+                <label>East Side Power</label>
+            </value>
+            <value>
+                <fullName>Imperial Irrigation District</fullName>
+                <default>false</default>
+                <label>Imperial Irrigation District</label>
+            </value>
+            <value>
+                <fullName>Redding</fullName>
+                <default>false</default>
+                <label>Redding</label>
+            </value>
+            <value>
+                <fullName>Riverside</fullName>
+                <default>false</default>
+                <label>Riverside</label>
+            </value>
+            <value>
+                <fullName>Roseville</fullName>
+                <default>false</default>
+                <label>Roseville</label>
+            </value>
+            <value>
+                <fullName>Victorville</fullName>
+                <default>false</default>
+                <label>Victorville</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>City of Vernon</fullName>
+                <default>false</default>
+                <label>City of Vernon</label>
+            </value>
+            <value>
+                <fullName>Colton Electric</fullName>
+                <default>false</default>
+                <label>Colton Electric</label>
+            </value>
+            <value>
+                <fullName>Lodi Electric Power</fullName>
+                <default>false</default>
+                <label>Lodi Electric Power</label>
+            </value>
+            <value>
+                <fullName>Port of Oakland</fullName>
+                <default>false</default>
+                <label>Port of Oakland</label>
+            </value>
+            <value>
+                <fullName>Modesto Irrigation District</fullName>
+                <default>false</default>
+                <label>Modesto Irrigation District</label>
+            </value>
+            <value>
+                <fullName>Turlock Irrigation District</fullName>
+                <default>false</default>
+                <label>Turlock Irrigation District</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

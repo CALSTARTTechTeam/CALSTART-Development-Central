@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WAZIP_EVSE_quantity_can_not_be_changed</fullName>
+    <active>true</active>
+    <errorConditionFormula>RecordType.DeveloperName = &quot;WDOT_Process&quot; &amp;&amp;  ISCHANGED( EVSE_Quantity_Requested__c ) &amp;&amp;  ISPICKVAL( StageName , &quot;Voucher Created&quot;)</errorConditionFormula>
+    <errorMessage>EVSE Quantity Requested cannot be changed after Voucher Request is &quot;Voucher created&quot;</errorMessage>
+</ValidationRule>

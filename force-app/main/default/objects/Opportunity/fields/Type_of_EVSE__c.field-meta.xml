@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type_of_EVSE__c</fullName>
+    <description>WSDOT Dealer should pick EVSE type while submitting Voucher Request</description>
+    <label>EVSE Infrastructure Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>≤50kW EV Port</fullName>
+                <default>false</default>
+                <label>≤50kW EV Port</label>
+            </value>
+            <value>
+                <fullName>51kW - 150kW EV Port</fullName>
+                <default>false</default>
+                <label>51kW - 150kW EV Port</label>
+            </value>
+            <value>
+                <fullName>151kW - 350kW EV Port</fullName>
+                <default>false</default>
+                <label>151kW - 350kW EV Port</label>
+            </value>
+            <value>
+                <fullName>≥351kW EV Port</fullName>
+                <default>false</default>
+                <label>≥351kW EV Port or MPU</label>
+            </value>
+            <value>
+                <fullName>Hydrogen Dispenser</fullName>
+                <default>false</default>
+                <label>Hydrogen Dispenser</label>
+            </value>
+            <value>
+                <fullName>Class 2b Infrastructure</fullName>
+                <default>false</default>
+                <label>Class 2b Infrastructure</label>
+            </value>
+            <value>
+                <fullName>Zero-Emission Fuel Credit</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Zero-Emission Fuel Credit</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

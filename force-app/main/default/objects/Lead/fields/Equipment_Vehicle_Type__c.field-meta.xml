@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Equipment_Vehicle_Type__c</fullName>
+    <description>Are you an On-Road or Off-Road Equipment/Vehicle Dealer?*</description>
+    <inlineHelpText>Are you an On-Road or Off-Road Equipment/Vehicle Dealer?*</inlineHelpText>
+    <label>Equipment/Vehicle Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>Equipment_Vehicle_Type</valueSetName>
+    </valueSet>
+    <visibleLines>3</visibleLines>
+</CustomField>

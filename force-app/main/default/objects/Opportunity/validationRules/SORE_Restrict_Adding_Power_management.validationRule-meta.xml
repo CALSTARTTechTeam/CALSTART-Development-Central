@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SORE_Restrict_Adding_Power_management</fullName>
+    <active>true</active>
+    <errorConditionFormula>RecordType.DeveloperName = &apos;SORE_Voucher_Process&apos; &amp;&amp; Number_of_Power_Management__c &gt; 2</errorConditionFormula>
+    <errorMessage>You are eligible for 2 Power Management per requestor.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>WAZIP_Can_not_update_Quantity_after_VC</fullName>
+    <active>true</active>
+    <description>The VPT team can not update the standard &quot;Quantity&quot; after VR &quot;Voucher Created&quot;</description>
+    <errorConditionFormula>Opportunity.RecordType.DeveloperName = &apos;WDOT_Process&apos; &amp;&amp; ISCHANGED( Quantity ) &amp;&amp; ISPICKVAL(Opportunity.StageName , &quot;Voucher Created&quot;)</errorConditionFormula>
+    <errorMessage>The Quantity field can not be updated after &quot;Voucher Created&quot; status</errorMessage>
+</ValidationRule>

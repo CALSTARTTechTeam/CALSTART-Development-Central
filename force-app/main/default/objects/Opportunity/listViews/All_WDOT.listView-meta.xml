@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All_WDOT</fullName>
+    <columns>OPPORTUNITY.STAGE_NAME</columns>
+    <columns>OPPORTUNITY.NAME</columns>
+    <columns>Are_you_requesting_EVSE__c</columns>
+    <columns>OPPORTUNITY.CREATED_DATE</columns>
+    <columns>Contact_Name__c</columns>
+    <columns>WAZIP_Equipment__c</columns>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>Vehicle1__c</columns>
+    <columns>Quantity_Requested__c</columns>
+    <columns>CREATEDBY_USER.ALIAS</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>OPPORTUNITY.RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>Opportunity.WDOT_Process</value>
+    </filters>
+    <label>All WAZIP</label>
+</ListView>

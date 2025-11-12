@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SORE_Restrict_Adding_Both_batt</fullName>
+    <active>true</active>
+    <errorConditionFormula>RecordType.DeveloperName = &apos;SORE_Voucher_Process&apos; &amp;&amp; PRIORVALUE( Number_of_Backpack__c ) &lt; Number_of_Backpack__c &amp;&amp;  PRIORVALUE( Number_of_Cartridge__c) &lt; Number_of_Cartridge__c</errorConditionFormula>
+    <errorMessage>Please add one type of battery at one time.</errorMessage>
+</ValidationRule>

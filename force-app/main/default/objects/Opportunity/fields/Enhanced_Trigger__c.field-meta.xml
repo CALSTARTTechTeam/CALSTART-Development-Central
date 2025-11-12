@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Enhanced_Trigger__c</fullName>
+    <description>If one of the Enhanced Question equal to Yes, then this field is true</description>
+    <formula>IF(
+  OR(
+ISPICKVAL( Is_your_business_Tribal_owned__c, &quot;Yes&quot;),
+ISPICKVAL(Is_Purchaser_Small_Business__c, &quot;Yes&quot;),
+ISPICKVAL(Business_has_non_profit_status__c, &quot;Yes&quot;),
+ISPICKVAL(Vehicle_performing_Drayage_operations__c, &quot;Yes&quot;),
+ISPICKVAL(Is_your_business_veteran_owned__c, &quot;Yes&quot;)
+  ), true, false)</formula>
+    <label>Enhanced Trigger</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

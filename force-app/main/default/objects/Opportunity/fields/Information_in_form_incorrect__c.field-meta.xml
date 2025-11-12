@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Information_in_form_incorrect__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>HVIP Voucher Request form uses this checkbox to trigger automation.</description>
+    <inlineHelpText>HVIP Voucher Request form uses this checkbox to trigger automation.</inlineHelpText>
+    <label>Information in the form incorrect?</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>
