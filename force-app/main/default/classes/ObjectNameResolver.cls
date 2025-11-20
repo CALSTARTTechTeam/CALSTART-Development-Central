@@ -8,11 +8,22 @@
 public class ObjectNameResolver {
 
     @InvocableMethod(label='Get Object Name from Record Id' description='Returns the object name for a given record Id')
-    public static List<Result> compile(List<Request> requestList) {
-        List<Result> resultsWrapper = new List<Result>();
-        for (Request request : requestList) {
-            Result result = new Result();
+    public static List<ResultWrapper> compile(List<RequestWrapper> inputList) {
+        List<ResultWrapper> results = new List<ResultWrapper>();
+        for (RequestWrapper input : inputList) {
             try {
+                ObjectNameResult resolver = new ObjectNameResult(input.recordId);
+                results.add(new ResultWrapper(resolver.getObjName(resolver.rcdId)));
+            } catch (Exception e) {
+                results.add(new ResultWrapper('Error: ' + e.getMessage()));
+            }
+        }
+        System.debug('results: ' + results);
+        return results;
+    }
+
+
+                /*
                 // Get the object name(s) from list of record Ids
                 result.objectNames = new List<String>();
                 if (request.recordId != null) {
@@ -59,17 +70,27 @@ public class ObjectNameResolver {
             objectNames.add(objectName);
         }
         return objectNames;
-    }
+    }*/
 
-    public class Request {
+    public class RequestWrapper {
         @InvocableVariable
         public String recordId;
 
-        @InvocableVariable
-        public List<String> recordIds;
+        //@InvocableVariable
+        //public List<String> recordIds;
     }
 
-    public class Result {
+    public class ResultWrapper {
+        @InvocableVariable(label='output') public String outputValue;
+
+        public ResultWrapper() {}
+
+        public ResultWrapper(String outputValue) {
+            this.outputValue = outputValue;
+        }
+    }
+
+    /*public class Result {
         @InvocableVariable
         public String objectName;
 
@@ -81,5 +102,5 @@ public class ObjectNameResolver {
 
         @InvocableVariable
         public List<String> errorMessages;
-    }
+    }*/
 }
